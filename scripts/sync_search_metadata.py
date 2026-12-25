@@ -48,7 +48,7 @@ def company():
             "@id": ORIGIN + "/#organization", "name": LEGAL, "legalName": LEGAL,
             "identifier": {"@type": "PropertyValue", "propertyID": "CIN", "value": CIN},
             "alternateName": ["SS49", BRAND, "SS49 Tech"], "url": ORIGIN + "/",
-            "description": "SS49 D1T1TECH is a custom software development company based in Nagpur, Maharashtra, India. We build applications, connected business systems, and digital products across industries.",
+            "description": "SS49 D1T1TECH is an operational software company based in Nagpur, Maharashtra, India. We build and implement custom software for education, petroleum, manufacturing and other industries.",
             "logo": ORIGIN + "/assets/brand/ss49-mark.png",
             "sameAs": ["https://www.instagram.com/ss49tech/",
                        "https://www.linkedin.com/company/ss49d1t1tech/",

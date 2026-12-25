@@ -3,11 +3,11 @@
   const siteRoot = script ? new URL("../../", script.src) : new URL("/", window.location.href);
   const main = document.querySelector("main");
   const navItems = [
-    ["Work", "projects/"],
-    ["Services", "services/"],
-    ["Pricing", "pricing/"],
-    ["About", "about/"],
-    ["Contact", "#project-enquiry"]
+    ["Systems", "projects/"],
+    ["Capabilities", "services/"],
+    ["Commercials", "pricing/"],
+    ["Company", "about/"],
+    ["Get started", "#project-enquiry"]
   ];
   const headers = document.querySelectorAll(".site-header");
 
@@ -36,11 +36,11 @@
       const link = document.createElement("a");
       const url = new URL(path, siteRoot);
       const targetPath = url.pathname.replace(/\/index\.html$/, "/");
-      const isCaseStudy = label === "Work" && (
+      const isCaseStudy = label === "Systems" && (
         currentPath.includes("/case-studies/") || currentPath.includes("/client-reviews/")
       );
-      const isService = label === "Services" && /\/(?:education-management-software-nagpur|business-data-analysis-systems|custom-software-development-dubai|internal-business-software-uae|workflow-automation-software-dubai)\/$/.test(currentPath);
-      const isCompany = label === "About" && /\/(?:careers|regions|uk|us|uae|raipur|nagpur-custom-software-company)\/$/.test(currentPath);
+      const isService = label === "Capabilities" && /\/(?:manufacturing-erp-software|petrol-pump-management-software|education-management-software-nagpur|business-data-analysis-systems|custom-software-development-dubai|internal-business-software-uae|workflow-automation-software-dubai)\/$/.test(currentPath);
+      const isCompany = label === "Company" && /\/(?:careers|regions|uk|us|uae|raipur|nagpur-custom-software-company)\/$/.test(currentPath);
 
       link.href = url.href;
       link.textContent = label;
@@ -57,7 +57,7 @@
     consultationLink.href = "https://calendly.com/shubhamsinghvr/strategy-call";
     consultationLink.target = "_blank";
     consultationLink.rel = "noopener";
-    consultationLink.textContent = "Discuss your project";
+    consultationLink.textContent = "Book a walkthrough";
 
     nav.replaceChildren(...navLinks, consultationLink);
 

@@ -2,8 +2,8 @@ import { scopeInstructions } from "./assistant-scope.mjs";
 
 // Manually curated public facts only. Never crawl the repository or client apps.
 export const knowledge = {
-  reviewed: "2026-10-07",
-  company: "SS49 D1T1TECH (OPC) PRIVATE LIMITED is a custom software company based in Nagpur, India. Founder: Shubham Singh. Work starts with each client's requirements and is not limited to a particular industry. The primary website is https://ss49d1t1tech.in/ and the public contact email is founder@ss49d1t1tech.in. Use SS49 D1T1TECH as the public brand and SS49 as the short name. The exact official company name is SS49 D1T1TECH (OPC) PRIVATE LIMITED. D1T1TECH contains two digit 1s.",
+  reviewed: "2026-12-26",
+  company: "SS49 D1T1TECH (OPC) PRIVATE LIMITED is an operational software company based in Nagpur, India. We build and implement custom software for education, petroleum, manufacturing and other industries. Founder: Shubham Singh. Work starts with each client's requirements and is not limited to a particular industry. The primary website is https://ss49d1t1tech.in/ and the public contact email is founder@ss49d1t1tech.in. Use SS49 D1T1TECH as the public brand and SS49 as the short name. The exact official company name is SS49 D1T1TECH (OPC) PRIVATE LIMITED. D1T1TECH contains two digit 1s.",
   story: "The founding purpose was to close the gap between having software and people being able to use it confidently. Understanding the work, implementation support, training, and adoption matter alongside the code.",
   approach: "Discuss goals, users, current processes, constraints, and priorities. Agree scope before making commitments. Project-specific prices, schedules, and technical feasibility must be confirmed by Shubham.",
   services: "Custom applications, connected business systems, workflow automation, role-specific portals, integrations, reporting, and data analysis. Work can replace spreadsheet processes, connect existing tools, or support a new software requirement. Portfolio industries are examples, not eligibility criteria.",

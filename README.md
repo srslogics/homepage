@@ -1,6 +1,6 @@
 # SS49 D1T1TECH Website
 
-Static multi-page website for SS49 D1T1TECH, a Nagpur-based custom software company offering remote delivery across India, the UAE, the UK, and the USA.
+Static multi-page website for SS49 D1T1TECH, a Nagpur-based operational software company offering remote delivery across India, the UAE, the UK, and the USA.
 
 Official company name: **SS49 D1T1TECH (OPC) PRIVATE LIMITED**. Short brand and logo: **SS49**. Primary website: **https://ss49d1t1tech.in/**. Public contact email: **founder@ss49d1t1tech.in**. Domain migration approved 7 October 2026; see `docs/domain-migration-2026-10-07.md` for hosting and Search Console steps still required after deployment.
 
