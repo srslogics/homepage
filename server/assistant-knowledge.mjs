@@ -48,7 +48,21 @@ export const knowledge = {
       workflow: "Farmers submit daily entries, feed and health updates, requests, and uploads. The owner reviews farm activity, feed stock, documents, finance entries, and reports.",
       source: "https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/"
     },
-    { client: "OctoMinds Preschool", system: "Multi-centre ERP across seven centres: admissions, fees and collections, child progress, centre operations, parent communication, and inventory", status: "In development" },
+    {
+      client: "OctoMinds Preschool", system: "Website, administration portal, inventory, teacher and parent apps across seven centres",
+      status: "In review", review: "Final user acceptance and security and privacy review pending as of 20 December 2026",
+      workflow: "Teachers record class updates and parents can switch between siblings. Online fee collection, payroll and transport tracking are outside the delivered scope.",
+      source: "https://ss49d1t1tech.in/case-studies/octominds-preschool/"
+    },
+    {
+      client: "Tuljai Petroleum", system: "Petrol pump management with station manager and owner apps", status: "New project",
+      workflow: "Managers record meter readings, collections, deliveries and expenses. Owners review daily reports and payables.",
+      source: "https://ss49d1t1tech.in/projects/#tuljai-petroleum"
+    },
+    {
+      client: "Triveni Wire Private Limited", system: "Custom manufacturing ERP", status: "In development",
+      source: "https://ss49d1t1tech.in/projects/#triveni-wire"
+    },
     { client: "Shirt Factory and Co.", system: "Business analysis system", status: "In development" },
     { client: "Restaurant chain in Nagpur (publicly unnamed)", system: "Customer engagement and loyalty program management", status: "In development" },
     { client: "Private bank in Nagpur (publicly unnamed)", system: "Housing-linked internal banking system", status: "In development" },

@@ -3,10 +3,20 @@ import json
 import unittest
 
 from search_content import Content
-from sync_search_metadata import ORIGIN, ROOT, SCHEMA, company_references, questions, sync
+from sync_search_metadata import ORIGIN, ROOT, SCHEMA, company_references, questions, sync, sync_brief
 
 
 class SearchMetadataTest(unittest.TestCase):
+    def test_brief_refresh_preserves_intro_and_removes_stale_entries(self):
+        pages = {ORIGIN + "/example/": ("Example", "Description", [("Who?", "Staff.")])}
+        for expanded in (True, False):
+            brief = sync_brief("Intro\n\n## Public page directory\nStale", pages, expanded)
+            self.assertTrue(brief.startswith("Intro\n"))
+            self.assertIn("[Example](" + ORIGIN + "/example/)", brief)
+            self.assertNotIn("Stale", brief)
+            self.assertEqual("Staff." in brief, expanded)
+            self.assertEqual(sync_brief(brief, pages, expanded), brief)
+
     def test_both_faq_layouts_in_document_order(self):
         source = '''<section id="frequently-asked-questions"><article class="card">
         <h3>What do you <strong>build</strong>?</h3><p>Apps &amp; platforms.</p>

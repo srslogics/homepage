@@ -6,7 +6,7 @@ import argparse
 import html
 import json
 import re
-import subprocess
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from search_content import Content
 
@@ -56,7 +56,7 @@ def company():
                        "https://clutch.co/profile/ss49-d1t1tech-opc-private",
                        "https://www.goodfirms.co/company/ss49-d1t1tech-opc-private-limited"],
             "email": "founder@ss49d1t1tech.in", "telephone": "+91-9270925106",
-            "founder": {"@id": ORIGIN + "/about/#founder"},
+            "founder": {"@id": ORIGIN + "/about/#founder", "name": "Shubham Singh"},
             "address": {"@type": "PostalAddress", "addressLocality": "Nagpur",
                         "addressRegion": "Maharashtra", "addressCountry": "IN"},
             "areaServed": ["India", "United Arab Emirates", "United Kingdom", "United States"]}
@@ -97,6 +97,8 @@ def sync(source):
         if node.get("@type") == "FAQPage" or node.get("@id") == ORIGIN + "/#organization":
             continue
         node = company_references(node)
+        if node.get("@id") == ORIGIN + "/about/#founder":
+            node["url"] = node["@id"]
         if node.get("@type") == "OfferCatalog" and services:
             node["itemListElement"] = [
                 {"@type": "Offer", "itemOffered": {**service, "provider": {"@id": ORIGIN + "/#organization"}}}
@@ -124,6 +126,10 @@ def sync(source):
     source = SCHEMA.sub("", source)
     source = re.sub(r'  <meta (?:property="(?:og:|article:)[^"]+"|name="twitter:[^"]+")[^>]*>\n', "", source)
     article = next((n for n in output if n.get("@type") == "Article"), None)
+    page = next(n for n in output if n.get("@type") in ("WebPage", "AboutPage", "CollectionPage"))
+    page["publisher"] = {"@id": ORIGIN + "/#organization"}
+    if article:
+        page["mainEntity"] = {"@id": article["@id"]}
     image = preview if article and preview else {"url": IMAGE, "width": "512", "height": "512", "alt": BRAND + " company logo"}
     image_type = "image/jpeg" if image["url"].endswith((".jpg", ".jpeg")) else "image/png"
     meta = {"og:locale": language.replace("-", "_") if "-" in language else "en_IN",
@@ -161,21 +167,62 @@ def sync(source):
     return source.replace("</head>", "\n".join(tags) + "\n</head>")
 
 
+def sync_brief(source, pages, expanded):
+    # Keep the editorial introduction; rebuild the directory from public pages only.
+    heading = "## Public page directory"
+    lines = [source.partition(heading)[0].rstrip(), "", heading, ""]
+    for url, (title, description, answers) in sorted(pages.items()):
+        link = f"[{title}]({url})"
+        if not expanded:
+            lines.append("- " + link)
+            continue
+        # Keep the former brand on its original pages, not in the current identity brief.
+        lines.extend(["### " + link, ""])
+        if not re.search(r"srs[ -]?logics", description, re.I):
+            lines.extend([description, ""])
+        for question, answer in answers:
+            if re.search(r"srs[ -]?logics", question + " " + answer, re.I):
+                continue
+            lines.extend([f"- {question}", f"  {answer}"])
+        if answers:
+            lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    files = subprocess.check_output(["git", "ls-files", "*.html"], cwd=ROOT, text=True).splitlines()
+    urls = ET.parse(ROOT / "sitemap.xml").findall("{*}url/{*}loc")
+    files = []
+    for loc in urls:
+        url = loc.text
+        if not url.startswith(ORIGIN + "/") or not url.endswith("/") or ".." in url or "//" in url[len(ORIGIN):]:
+            raise ValueError(f"Invalid sitemap URL: {url}")
+        files.append(url.removeprefix(ORIGIN + "/") + "index.html")
+    pages = {}
     changed = []
     for file in files:
         path = ROOT / file
         source = path.read_text()
         updated = sync(source)
+        if 'http-equiv="refresh"' not in updated:
+            nodes = (json.loads(m[1]) for m in SCHEMA.finditer(updated))
+            page = next(n for n in nodes if n.get("@type") in ("WebPage", "AboutPage", "CollectionPage"))
+            pages[page["url"]] = (page["name"], page["description"], Content(updated).questions())
         if updated != source:
             changed.append(file)
             if not args.check:
                 path.write_text(updated)
-    print(f"{'Out of sync' if args.check else 'Updated'}: {len(changed)} pages")
+    for file in ("llms.txt", "llms-full.txt"):
+        path = ROOT / file
+        source = path.read_text()
+        updated = sync_brief(source, pages, expanded=file == "llms-full.txt")
+        if updated != source:
+            changed.append(file)
+            if not args.check:
+                path.write_text(updated)
+    print(f"{'Out of sync' if args.check else 'Updated'}: {len(changed)} files")
     if args.check and changed:
         raise SystemExit("\n".join(changed))
 

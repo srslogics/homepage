@@ -17,7 +17,8 @@ test('social previews use the company logo or a visible case-study image with ma
   assert.equal(png.readUInt32BE(16), 512);
   assert.equal(png.readUInt32BE(20), 512);
   assert.ok(png.length < 300000);
-  let checked = 0;
+  const expected = new Set([...((await read('sitemap.xml')).matchAll(/<loc>([^<]+)<\/loc>/g))].map(match => match[1]));
+  const checked = new Set();
   for (const file of files) {
     const html = await read(file);
     if (!html.includes('<meta property="og:image"')) continue;
@@ -38,9 +39,10 @@ test('social previews use the company logo or a visible case-study image with ma
       assert.ok(html.includes(`<meta property="og:image:${dimension}" content="${evidence ? attribute(dimension) : '512'}">`), file);
     }
     assert.ok(html.includes(`<meta name="twitter:card" content="${evidence ? 'summary_large_image' : 'summary'}">`), file);
-    checked++;
+    assert.ok(!checked.has(canonical), file);
+    checked.add(canonical);
   }
-  assert.equal(checked, 30, 'all non-redirect pages should have social preview metadata');
+  assert.deepEqual(checked, expected, 'all sitemap pages should have social preview metadata');
 });
 
 test('company identity links are not confused with the founder and fonts are compact', async () => {

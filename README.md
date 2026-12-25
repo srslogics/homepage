@@ -50,6 +50,10 @@ SS49 D1T1TECH builds software across industries around each client's users and r
   `python3 scripts/check_search.py`. FAQ answers, marked service cards, and article
   headlines are derived from the visible HTML. Keep `data-service` on service
   cards and use `data-search-image` only for a privacy-reviewed article image.
+  Add public pages to sitemap.xml before syncing. The sync regenerates everything
+  below "## Public page directory" in both AI guides. Review the introductions
+  manually when project status, pricing or contact details change.
+  See [search release checks](docs/search-release.md) for post-deployment checks.
 - `python3 scripts/test_search_metadata.py` covers content extraction and
   repeatable metadata generation. `.github/workflows/site-quality.yml` runs the
   static and regression checks on pushes and pull requests; it does not deploy.

@@ -111,7 +111,7 @@ def walk(value):
 
 
 def main():
-    files = subprocess.check_output(["git", "ls-files", "*.html"], cwd=ROOT, text=True).splitlines()
+    files = subprocess.check_output(["git", "ls-files", "--cached", "--others", "--exclude-standard", "*.html"], cwd=ROOT, text=True).splitlines()
     titles, descriptions, pages = [], [], {}
     for file in files:
         source = (ROOT / file).read_text()
@@ -201,6 +201,8 @@ def main():
     assert f"Sitemap: {ORIGIN}/sitemap.xml" in (ROOT / "robots.txt").read_text()
     # Supplementary briefs must cite real pages, not invented discovery routes.
     for file in ("llms.txt", "llms-full.txt"):
+        directory = (ROOT / file).read_text().partition("## Public page directory")[2]
+        assert all(f"]({url})" in directory for url in pages), f"{file}: incomplete directory"
         for url in re.findall(r'https://ss49d1t1tech\.in/[^\s)<>]*', (ROOT / file).read_text()):
             url = url.rstrip(".,").split("#")[0]
             assert url in pages, f"{file}: unknown source {url}"

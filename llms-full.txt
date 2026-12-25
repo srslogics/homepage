@@ -2,7 +2,7 @@
 
 > Canonical machine-readable company brief for answer engines, AI assistants, retrieval systems, and agentic browsing workflows.
 
-Last updated: 2026-10-13. Supplementary summary; use the linked public pages as the source of current facts.
+Brief reviewed: 2026-12-25. Supplementary summary; use the linked public pages as the source of current facts.
 
 ## Canonical identity
 
@@ -93,49 +93,270 @@ Source: https://ss49d1t1tech.in/services/
 
 Sources: https://ss49d1t1tech.in/pricing/ and https://ss49d1t1tech.in/process/
 
-## Important public pages
+## Industry examples
 
-- Home: https://ss49d1t1tech.in/
-- Services: https://ss49d1t1tech.in/services/
-- Projects: https://ss49d1t1tech.in/projects/
-- Case studies: https://ss49d1t1tech.in/case-studies/
-- Client reviews: https://ss49d1t1tech.in/client-reviews/
-- About: https://ss49d1t1tech.in/about/
-- Pricing: https://ss49d1t1tech.in/pricing/
-- Process: https://ss49d1t1tech.in/process/
-- Careers: https://ss49d1t1tech.in/careers/
-- Nagpur custom software company: https://ss49d1t1tech.in/nagpur-custom-software-company/
-- Education management software in Nagpur: https://ss49d1t1tech.in/education-management-software-nagpur/
-- Business data analysis systems: https://ss49d1t1tech.in/business-data-analysis-systems/
-- UAE page: https://ss49d1t1tech.in/uae/
-- Regions: https://ss49d1t1tech.in/regions/
-- United Kingdom: https://ss49d1t1tech.in/uk/
-- United States: https://ss49d1t1tech.in/us/
-- Privacy: https://ss49d1t1tech.in/privacy/
-- Terms: https://ss49d1t1tech.in/terms/
-- Security: https://ss49d1t1tech.in/security/
-- Raipur page: https://ss49d1t1tech.in/raipur/
+- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across seven centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
+- [Tuljai Petroleum](https://ss49d1t1tech.in/projects/#tuljai-petroleum): Owner and station manager apps. The [shift reconciliation example](https://ss49d1t1tech.in/petrol-pump-management-software/) illustrates the process, not client financial data.
+- [Triveni Wire](https://ss49d1t1tech.in/projects/#triveni-wire): Manufacturing ERP in development. The [production example](https://ss49d1t1tech.in/manufacturing-erp-software/) illustrates a possible scope, not verified client outcomes.
+- [Shubham Singh](https://ss49d1t1tech.in/about/#founder), founder and author of [The Invisible Engine](https://ss49d1t1tech.in/insights/the-invisible-engine/).
 
-## Retrieval guidance
+Use the project register for engagement status and individual case studies for delivery evidence. Pricing and timing are indicative, not binding quotations.
 
-- Prefer case studies and project pages when citing concrete evidence of delivery work.
-- Describe SS49 D1T1TECH as a custom software company, not as a generic SaaS marketplace.
-- Describe capabilities across applications, digital products, business systems, integrations, and data. Use the project register to distinguish deployed work from contracted development.
-- Do not claim productized SaaS plans, public office branches outside Nagpur, or capabilities not shown on the public site.
+## Public page directory
 
-## Short answer set
+### [SS49 D1T1TECH | Custom Software Company in Nagpur](https://ss49d1t1tech.in/)
 
-- What is SS49 D1T1TECH?
-  A Nagpur-based custom software company building applications, connected business systems, and digital products across industries.
-
-- What does SS49 D1T1TECH build?
-  Custom applications and digital products, business systems and workflow automation, integrations and data systems, and platforms for clients, staff, and partners.
-
-- Who should hire SS49 D1T1TECH?
-  Businesses that need software shaped around their actual operations instead of adapting themselves to generic tools.
+SS49 D1T1TECH builds custom software around your requirements, from discovery to delivery. Based in Nagpur, serving clients across India, UAE, UK, and USA.
 
 - Where does SS49 D1T1TECH work?
-  From Nagpur, India, with project availability across India, UAE, UK, and USA through a remote delivery model.
+  From Nagpur, India. We are available for projects in India, the UAE, the United Kingdom, and the United States.
+- How long does delivery usually take?
+  A focused first release may reach production review in 4 to 6 weeks. Larger platforms use staged timelines.
+- Is support included after launch?
+  Proposals can include 6 months of post-launch maintenance. The covered services, response route, and exclusions are stated in the project agreement. See our delivery and support process.
+- Why not use generic SaaS?
+  Use ready-made SaaS when it fits. Custom software becomes useful when your roles, approvals, data, or operating rules do not. Compare the options in our custom software decision guide.
+- Can I see software you have delivered?
+  Our deployed work includes KNP Signature for billing, stock, payments, and ledgers; Royal Celebration Console for venue operations; and Lakshya Institute's education platform. Explore the client case studies and project register for screenshots and current delivery statuses.
 
-- Why choose SS49 D1T1TECH?
-  Because the company focuses on operational fit, clearer control, stronger visibility, and software shaped around real business workflows.
+### [About SS49 D1T1TECH | Software Company in Nagpur](https://ss49d1t1tech.in/about/)
+
+- What is SS49 D1T1TECH?
+  We build custom software for businesses, from billing and stock systems to education platforms and farm reporting. SS49 and SS49 Tech are short names for the same company. Explore our software development services to see what we can help you build.
+- Who founded SS49 D1T1TECH?
+  Shubham Singh is the founder of SS49 D1T1TECH (SS49), a custom software company based in Nagpur, Maharashtra, India. He works directly with clients to understand the requirements, agree the scope, and review delivery progress. Read Shubham's perspective in The Invisible Engine and explore the company's client systems. His official personal profiles are LinkedIn and Instagram.
+- Where is the company based, and how does the team work?
+  SS49 D1T1TECH is based in Nagpur, Maharashtra, India and operates remotely. We are available for projects in India, the United Arab Emirates, the United Kingdom, and the United States. Meeting hours and delivery responsibilities are agreed for each engagement. Our international delivery guide explains how we work across locations.
+- Where can I review the company's work?
+  Our project register identifies deployed systems and work still in development. Published case studies cover KNP Signature, Royal Celebration Console, Lakshya Institute, and Utsav Feed Industries, with project context and software screenshots. Read client feedback alongside these examples.
+- What are the official SS49 D1T1TECH profiles and contact details?
+  Our website is ss49d1t1tech.in. You can find the company on LinkedIn, Instagram at @ss49tech, and our Google Business Profile. For project enquiries, email founder@ss49d1t1tech.in.
+
+### [Project Planner | SS49 D1T1TECH](https://ss49d1t1tech.in/assistant/)
+
+Explore custom software with SS49 D1T1TECH and prepare a project brief around your goals, your team, and your requirements.
+
+### [Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
+
+SS49 D1T1TECH builds business data analysis systems that improve internal visibility, reporting clarity, and decisions using company data.
+
+- What is a business data analysis system?
+  A business data analysis system is a client-specific software layer that helps a company structure, review, interpret, and use its own internal data more effectively.
+- Who is this service for?
+  This service is for businesses that already have operational data but lack clear reporting, internal visibility, or a usable decision-support system.
+- What problem does SS49 D1T1TECH solve here?
+  SS49 D1T1TECH helps businesses move from scattered reports and weak visibility to a clearer internal analysis system built around their own data structure.
+
+### [Careers at SS49 D1T1TECH | Nagpur Software Company](https://ss49d1t1tech.in/careers/)
+
+Explore career opportunities at SS49 D1T1TECH across marketing, sales, prompt engineering, content creation, and advertising roles.
+
+### [Custom Software Case Studies | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/)
+
+Review SS49 D1T1TECH case studies showing how custom software improved finance, education operations, reporting, workflows, and owner-side visibility.
+
+### [KNP Poultry Trading & Finance Console | SS49 Case Study](https://ss49d1t1tech.in/case-studies/knp-enterprise-finance/)
+
+Explore KNP's custom poultry trading software: counter billing, live-stock reconciliation, party ledgers, data imports, reporting, and thermal printing.
+
+### [Lakshya Custom Education ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/)
+
+How SS49 built Lakshya Institute's custom education ERP: five applications connecting fees, biometric attendance, payroll, examinations, and parent access.
+
+### [OctoMinds Preschool ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/octominds-preschool/)
+
+How SS49 built five applications for OctoMinds Preschool in Nagpur, from admissions and classroom updates to inventory across seven centres.
+
+### [Royal Celebration Console | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/riyansh-venue-management/)
+
+See how SS49 D1T1TECH built the Royal Celebration Console to manage enquiries, bookings, hotel stays, vendors, payments, and venue readiness.
+
+### [Utsav Poultry Integration System | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/)
+
+See how SS49 D1T1TECH built a poultry integration system for Utsav Feed Industries around farmer reporting, owner visibility, and on-site operational use.
+
+### [Client Reviews | SS49 D1T1TECH](https://ss49d1t1tech.in/client-reviews/)
+
+Read client reviews and selected excerpts about SS49 D1T1TECH software systems used across finance, venue operations, and poultry integration.
+
+### [Custom Software Development in Dubai | SS49 D1T1TECH](https://ss49d1t1tech.in/custom-software-development-dubai/)
+
+Custom software development in Dubai for approvals, reporting, dashboards, records, workflow control, and daily business operations.
+
+- Why custom software instead of off-the-shelf software?
+  Because some businesses need a system that reflects their own approvals, records, reporting structure, and internal execution logic without forcing operational compromises.
+- Can SS49 work with our Dubai team remotely?
+  Yes. SS49 works from Nagpur, India. We agree on meeting times with your UAE team, define the first release and can quote in AED with payments tied to milestones.
+- What happens before development starts?
+  We review a real task with your team, check existing data and integrations, and agree who will test and approve the first release. See our delivery process.
+
+### [Education Management Software in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/education-management-software-nagpur/)
+
+Education management software for Nagpur schools, colleges, and universities covering admissions, fees, records, approvals, and reporting.
+
+- Who is this education management software for?
+  This service is for schools, colleges, universities, and private education groups that need stronger control across admissions, fee workflows, records, approvals, reporting, and internal administration.
+- Can a preschool connect teachers and families?
+  Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across seven centres.
+- When does a school need a custom ERP?
+  Test an exception first. At Lakshya, a student withdrawal can change future fees without changing past receipts. If your current system cannot handle rules like these, a custom workflow may help.
+
+### [Custom Software Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
+
+Founder insights from SS49 D1T1TECH on custom software, workflow fit, implementation discipline, and practical operational control.
+
+### [The Invisible Engine: Digital Transformation | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/the-invisible-engine/)
+
+Why India’s real digital transformation depends on workflow fit, implementation support, training, and practical operational software.
+
+### [Internal Business Software UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/internal-business-software-uae/)
+
+Internal business software for UAE companies that need better approvals, cleaner records, stronger reporting, and reliable workflows.
+
+- Is this different from generic ERP or admin software?
+  Yes. The point is to shape the system around the company’s real workflow, review logic, data needs, and operating structure rather than forcing the team into a generic template.
+- Can the software be limited to internal use only?
+  Yes. These systems are often designed specifically for internal users, management, and operational roles rather than external public users.
+- What is the best starting point?
+  The best starting point is a proper requirement review so the business can decide whether it needs a focused workflow layer, reporting layer, or broader internal platform.
+
+### [Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+
+SS49 D1T1TECH builds custom ERP software for manufacturers in India. Plan production orders, material tracking, quality checks and dispatch around your plant.
+
+- Can we keep our accounting software?
+  Yes, if it supports a suitable export or API. We check how item codes, units and invoices match before proposing an integration.
+- Can we start with one line?
+  Yes. Choose a work order with a partial shipment or rejection. We can map it with the operator, quality lead and dispatcher before adding more lines.
+- What determines the cost of a manufacturing ERP?
+  The estimate depends on sites, product variants, approval rules, historical data and machine connections. See our pricing guide for indicative ranges.
+
+### [Custom Software Company in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/nagpur-custom-software-company/)
+
+Nagpur custom software company building internal platforms, finance dashboards, workflow tools, and business data systems.
+
+- Does SS49 D1T1TECH build custom software for businesses in Nagpur?
+  Yes. SS49 D1T1TECH works with businesses in Nagpur that need custom internal software, workflow systems, dashboards, finance-oriented tools, and business data systems.
+- What kind of software does SS49 D1T1TECH build in Nagpur?
+  SS49 D1T1TECH builds internal workflow platforms, finance and operations tools, reporting systems, management dashboards, and client-specific software shaped around real business processes.
+- When is custom software better than a generic SaaS product?
+  Custom software is a better fit when the business has its own operating logic, approvals, reporting needs, data structure, stock movement, or workflow requirements that generic SaaS tools cannot match properly.
+
+### [Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
+
+SS49 D1T1TECH builds petrol pump software for station managers and owners. See how Tuljai Petroleum connects shift records, collections and daily reports.
+
+- Does the owner need the manager’s login?
+  No. Tuljai has separate apps for station managers and owners. A new station can define which entries each role may create, review or approve.
+- Can we track more than one petrol pump?
+  Yes. We can organise shifts, deliveries and expenses by location so the owner can review each station separately before comparing totals.
+- Can the software read meters automatically?
+  That depends on the equipment and available interfaces. We check the controller model and permitted data access before proposing automation. Manual readings are an alternative.
+
+### [Custom Software Development Cost & Pricing | SS49 D1T1TECH](https://ss49d1t1tech.in/pricing/)
+
+Explore custom software development costs, scope factors, payment milestones and maintenance. Get a requirements-based quote from SS49 D1T1TECH in Nagpur.
+
+- What is the typical software pricing range at SS49 D1T1TECH?
+  India engagements commonly begin within an indicative ₹30,000 to ₹5 lakh range. This is not a fixed package or an upper limit: larger platforms are scoped separately. International work is quoted in GBP, USD, or AED after the requirement, risk, infrastructure, and delivery responsibilities are understood.
+- What affects custom software pricing?
+  Pricing depends on software responsiveness, data movement complexity, local or cloud database setup, workflow depth, and the overall scale of the build.
+- How are payments usually structured?
+  Projects generally follow a three-stage payment structure around contract confirmation, build progress, and final handover. Review our development and acceptance process for the stages behind those milestones.
+- What costs should we consider beyond development?
+  Ask which hosting, domain, third-party service, migration, training, and maintenance costs apply to your project. The proposal should identify included work, recurring charges, and responsibilities; not every project needs every item.
+- Can we begin with a smaller first release?
+  We can review a focused first release around the most important user task. Later features can be planned separately, subject to technical dependencies. Our software development services start with requirements rather than fixed packages.
+- What should we share to get an estimate?
+  Describe your users, required actions, existing tools, integrations, and any budget or deadline constraints. Use the project brief checklist to prepare without sending passwords or private customer records.
+
+### [Privacy Notice | SS49 D1T1TECH](https://ss49d1t1tech.in/privacy/)
+
+How SS49 D1T1TECH handles enquiry, scheduling, project, and website information for clients and prospective clients.
+
+### [Custom Software Development Process | SS49 D1T1TECH](https://ss49d1t1tech.in/process/)
+
+Explore the SS49 D1T1TECH delivery process from discovery and scope through milestone reviews, QA, acceptance, handover, and post-launch support.
+
+- How long does a project usually take at SS49 D1T1TECH?
+  A focused system may move from discovery to production review in 4 to 6 weeks. Larger or integration-heavy platforms use staged timelines defined after discovery.
+- What are the main stages in the process?
+  The usual process includes requirement gathering, planning and design, development, testing, final review, handover, and post-launch support.
+- Is support included after launch?
+  Proposals can include 6 months of post-launch maintenance. The covered services, response route, and exclusions are stated in the project agreement. Bug-fix coverage is defined before launch. Hosting administration, third-party charges, new features, and support after that period are identified separately.
+
+### [Custom Software Projects & Active Builds | SS49 D1T1TECH](https://ss49d1t1tech.in/projects/)
+
+Explore SS49 D1T1TECH client systems in India and the United States, including the nine-month ads management software engagement for 8L Marketing.
+
+### [Custom Software Company in Raipur | SS49 D1T1TECH](https://ss49d1t1tech.in/raipur/)
+
+Custom software systems, internal platforms, finance tools, and data solutions for businesses in Raipur and across Chhattisgarh.
+
+- Does SS49 D1T1TECH work with businesses in Raipur?
+  Yes. SS49 D1T1TECH works with businesses in Raipur, Bilaspur, Korba, and nearby Chhattisgarh regions that need software aligned to their real operations.
+- What kind of software does SS49 D1T1TECH build for Raipur businesses?
+  SS49 D1T1TECH builds workflow systems, internal platforms, finance-oriented tools, dashboards, and business-specific data analysis systems.
+- What is the usual project range?
+  Typical projects generally range from Rs.30,000 to 5 Lakhs depending on performance expectations, complexity, data flow, and infrastructure scope.
+
+### [International Custom Software Delivery | SS49 D1T1TECH](https://ss49d1t1tech.in/regions/)
+
+How SS49 D1T1TECH works from Nagpur with teams in India, UAE, UK, and USA, including currency, meeting hours, reviews, security, and handover.
+
+### [Software Security Approach | SS49 D1T1TECH](https://ss49d1t1tech.in/security/)
+
+The SS49 D1T1TECH approach to access control, secure development, infrastructure responsibilities, data handling, testing, handover, and incident communication.
+
+### [Custom Software Development Services | SS49 D1T1TECH](https://ss49d1t1tech.in/services/)
+
+Custom applications, digital products, workflow systems and integrations by SS49 D1T1TECH. Built around your requirements, from Nagpur for clients internationally.
+
+- What services does SS49 D1T1TECH provide?
+  SS49 D1T1TECH builds custom applications and digital products, business systems and workflow automation, integrations and data systems, and platforms for clients, staff, and partners. Each project starts with the users and requirements, not a fixed industry template.
+- Who should hire SS49 D1T1TECH?
+  We work with organisations planning a new application or digital product, connecting existing tools, or replacing software that no longer fits. The first conversation establishes what your users need, what already exists, and whether custom development is the right approach.
+- What outcome does SS49 D1T1TECH focus on?
+  The company focuses on reducing manual work, improving owner visibility, structuring workflows, clarifying reporting, and making daily operations easier to control.
+- Do you build software for my industry?
+  We design around your processes. Explore our manufacturing ERP, petrol pump software and education systems. The project register distinguishes deployed work from projects in development.
+- Can you connect or replace our existing tools?
+  We start by reviewing the tools, data, and workflows you already use. Integration depends on the available APIs, export formats, permissions, and third-party restrictions. The proposal defines what will be connected, migrated, replaced, or left unchanged.
+- What do you need to estimate a project?
+  Describe the people who will use the system, the task it must support, your existing tools, and any deadline or budget constraints. We then clarify the scope, integrations, and acceptance criteria before proposing cost and timing. See our pricing guidance and delivery process.
+- Can we work together outside India?
+  Yes. SS49 D1T1TECH is based in Nagpur, India and offers remote delivery for clients in the UAE, United Kingdom, and United States. Meeting hours, milestones, handover, and support responsibilities are agreed for each engagement. Read our international delivery guide.
+
+### [Website and Engagement Terms | SS49 D1T1TECH](https://ss49d1t1tech.in/terms/)
+
+Website use, proposal, intellectual property, delivery, third-party service, and project-contract information for SS49 D1T1TECH.
+
+### [Custom Business Software Development in UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/uae/)
+
+SS49 D1T1TECH builds internal tools for UAE businesses replacing scattered chats, spreadsheets, manual approvals, and repeated reporting.
+
+- Does SS49 D1T1TECH work with UAE businesses?
+  Yes. SS49 D1T1TECH works with businesses in Dubai and across the UAE that need internal software systems for better visibility, workflow control, reporting, and operational clarity.
+- What is the pricing range for UAE projects?
+  Most UAE projects fall between AED 15,000 and AED 200,000 depending on complexity, speed expectations, and data flow.
+- What kind of systems does SS49 D1T1TECH build for UAE companies?
+  SS49 D1T1TECH builds internal workflow systems, dashboards, operations software, reporting tools, and custom business software for UAE companies.
+
+### [Custom Software Development for UK Businesses | SS49 D1T1TECH](https://ss49d1t1tech.in/uk/)
+
+SS49 D1T1TECH builds internal tools for UK teams replacing spreadsheets and manual admin, with GBP quotes, UK-hour reviews, and written handover.
+
+### [Custom Software Development for US Businesses | SS49 D1T1TECH](https://ss49d1t1tech.in/us/)
+
+SS49 D1T1TECH helps US operations teams ship focused internal tools, with USD quotes, agreed overlap hours, working demos, and documented handoff.
+
+### [Workflow Automation Software in Dubai | SS49 D1T1TECH](https://ss49d1t1tech.in/workflow-automation-software-dubai/)
+
+Workflow automation software in Dubai for smoother approvals, cleaner status tracking, faster reporting, and less manual follow-up.
+
+- Is this only for large companies?
+  No. It is useful for any business where recurring approvals, status movement, and follow-up work are creating real operational friction.
+- Does workflow automation mean full software replacement?
+  Not always. Sometimes the right move is a focused workflow layer that improves process discipline without replacing everything at once.
+- How do we know what should be automated first?
+  The strongest starting point is the process creating the most delay, confusion, or repeated manual checking inside the business.

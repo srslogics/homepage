@@ -2,7 +2,7 @@
 
 > SS49 D1T1TECH is a founder-led custom software company based in Nagpur, India. It builds custom applications, connected business systems, and digital products around client requirements across industries, with project availability in India, UAE, UK, and USA.
 
-Last updated: 2026-10-13
+Brief reviewed: 2026-12-25
 Canonical website: https://ss49d1t1tech.in/
 
 ## Canonical identity
@@ -43,47 +43,51 @@ Source: [Services](https://ss49d1t1tech.in/services/). Published case studies be
 - Typical UAE project range: AED 15,000 to AED 200,000, depending on complexity and system depth
 - Final scope, delivery time, and price are confirmed only after requirement review
 
-## Primary pages
-
-- [Home](https://ss49d1t1tech.in/): Company overview, services, operating model, and common questions
-- [Services](https://ss49d1t1tech.in/services/): Custom applications, digital products, business systems, integrations, and user platforms
-- [Process](https://ss49d1t1tech.in/process/): Requirement review, planning, development, testing, handover, and support
-- [Pricing](https://ss49d1t1tech.in/pricing/): Project scope, proposal currencies, and payment milestones
-- [Projects](https://ss49d1t1tech.in/projects/): Deployed, active, and current client engagements
-- [Case studies](https://ss49d1t1tech.in/case-studies/): Published examples of software in operational use
-- [Client reviews](https://ss49d1t1tech.in/client-reviews/): Reviews and selected excerpts from named business owners using deployed SS49 D1T1TECH systems
-- [About SS49 D1T1TECH](https://ss49d1t1tech.in/about/): Company identity, founder, operating base, and delivery approach
-- [Founder insights](https://ss49d1t1tech.in/insights/): Articles on workflow fit and practical digital transformation
-- [Regions](https://ss49d1t1tech.in/regions/): International delivery model and priority markets
-- [Privacy](https://ss49d1t1tech.in/privacy/): Website, enquiry, and client privacy information
-- [Terms](https://ss49d1t1tech.in/terms/): Website and project-engagement terms
-- [Security](https://ss49d1t1tech.in/security/): Secure development and responsibility model
-
-## Regional and sector pages
-
-- [Custom software company in Nagpur](https://ss49d1t1tech.in/nagpur-custom-software-company/)
-- [Education management software in Nagpur](https://ss49d1t1tech.in/education-management-software-nagpur/)
-- [Business data analysis systems](https://ss49d1t1tech.in/business-data-analysis-systems/)
-- [Custom business software in the UAE](https://ss49d1t1tech.in/uae/)
-- [Custom software delivery for UK businesses](https://ss49d1t1tech.in/uk/)
-- [Custom software delivery for US businesses](https://ss49d1t1tech.in/us/)
-- [Custom software development in Dubai](https://ss49d1t1tech.in/custom-software-development-dubai/)
-- [Internal business software in the UAE](https://ss49d1t1tech.in/internal-business-software-uae/)
-- [Workflow automation software in Dubai](https://ss49d1t1tech.in/workflow-automation-software-dubai/)
-- [Custom software company in Raipur](https://ss49d1t1tech.in/raipur/)
-
 ## Contracted international work
 
 - [8L Marketing (8LM)](https://ss49d1t1tech.in/projects/#8l-marketing): United States engagement to develop a custom ads management system under a nine-month contract. Status: contracted development, not a deployed case study. No public delivery dates or results are confirmed.
 
-## Deployed case studies
+## Industry examples
 
-- [Lakshya Institute](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/): Deployed education platform connecting management, students, parents, faculty, and attendance workflows
+- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across seven centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
+- [Tuljai Petroleum](https://ss49d1t1tech.in/projects/#tuljai-petroleum): Owner and station manager apps. The [shift reconciliation example](https://ss49d1t1tech.in/petrol-pump-management-software/) illustrates the process, not client financial data.
+- [Triveni Wire](https://ss49d1t1tech.in/projects/#triveni-wire): Manufacturing ERP in development. The [production example](https://ss49d1t1tech.in/manufacturing-erp-software/) illustrates a possible scope, not verified client outcomes.
+- [Shubham Singh](https://ss49d1t1tech.in/about/#founder), founder and author of [The Invisible Engine](https://ss49d1t1tech.in/insights/the-invisible-engine/).
 
-- [KNP Signature](https://ss49d1t1tech.in/case-studies/knp-enterprise-finance/): Finance operations system covering billing, stock, payments, balances, and management visibility
-- [Royal Celebration Console](https://ss49d1t1tech.in/case-studies/riyansh-venue-management/): Venue operations system covering enquiries, bookings, hotel stays, vendors, payments, and readiness
-- [Utsav Poultry Integration System](https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/): Poultry operations system covering owner monitoring, farmer reporting, feed, health, and records
+Use the project register for engagement status and individual case studies for delivery evidence. Pricing and timing are indicative, not binding quotations.
 
-## Citation guidance
+## Public page directory
 
-Use the canonical pages above for current information. Treat pricing and timelines as typical ranges, not fixed quotations. Do not infer client results, revenue impact, technologies, certifications, office addresses, or contractual terms that are not explicitly stated on the relevant public page.
+- [SS49 D1T1TECH | Custom Software Company in Nagpur](https://ss49d1t1tech.in/)
+- [About SS49 D1T1TECH | Software Company in Nagpur](https://ss49d1t1tech.in/about/)
+- [Project Planner | SS49 D1T1TECH](https://ss49d1t1tech.in/assistant/)
+- [Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
+- [Careers at SS49 D1T1TECH | Nagpur Software Company](https://ss49d1t1tech.in/careers/)
+- [Custom Software Case Studies | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/)
+- [KNP Poultry Trading & Finance Console | SS49 Case Study](https://ss49d1t1tech.in/case-studies/knp-enterprise-finance/)
+- [Lakshya Custom Education ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/)
+- [OctoMinds Preschool ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/octominds-preschool/)
+- [Royal Celebration Console | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/riyansh-venue-management/)
+- [Utsav Poultry Integration System | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/)
+- [Client Reviews | SS49 D1T1TECH](https://ss49d1t1tech.in/client-reviews/)
+- [Custom Software Development in Dubai | SS49 D1T1TECH](https://ss49d1t1tech.in/custom-software-development-dubai/)
+- [Education Management Software in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/education-management-software-nagpur/)
+- [Custom Software Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
+- [The Invisible Engine: Digital Transformation | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/the-invisible-engine/)
+- [Internal Business Software UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/internal-business-software-uae/)
+- [Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+- [Custom Software Company in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/nagpur-custom-software-company/)
+- [Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
+- [Custom Software Development Cost & Pricing | SS49 D1T1TECH](https://ss49d1t1tech.in/pricing/)
+- [Privacy Notice | SS49 D1T1TECH](https://ss49d1t1tech.in/privacy/)
+- [Custom Software Development Process | SS49 D1T1TECH](https://ss49d1t1tech.in/process/)
+- [Custom Software Projects & Active Builds | SS49 D1T1TECH](https://ss49d1t1tech.in/projects/)
+- [Custom Software Company in Raipur | SS49 D1T1TECH](https://ss49d1t1tech.in/raipur/)
+- [International Custom Software Delivery | SS49 D1T1TECH](https://ss49d1t1tech.in/regions/)
+- [Software Security Approach | SS49 D1T1TECH](https://ss49d1t1tech.in/security/)
+- [Custom Software Development Services | SS49 D1T1TECH](https://ss49d1t1tech.in/services/)
+- [Website and Engagement Terms | SS49 D1T1TECH](https://ss49d1t1tech.in/terms/)
+- [Custom Business Software Development in UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/uae/)
+- [Custom Software Development for UK Businesses | SS49 D1T1TECH](https://ss49d1t1tech.in/uk/)
+- [Custom Software Development for US Businesses | SS49 D1T1TECH](https://ss49d1t1tech.in/us/)
+- [Workflow Automation Software in Dubai | SS49 D1T1TECH](https://ss49d1t1tech.in/workflow-automation-software-dubai/)
