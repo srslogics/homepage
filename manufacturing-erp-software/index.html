@@ -16,6 +16,8 @@
   <link rel="manifest" href="/manifest.json?v=20261006-ss49">
   <link rel="stylesheet" href="../assets/css/main.css?v=20261006-enterprise">
   <link rel="stylesheet" href="../assets/css/enterprise.css?v=20261105-coral-accents">
+  <link rel="stylesheet" href="../assets/css/system-tour.css?v=1">
+  <script defer src="../assets/js/system-tour.js?v=1"></script>
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH">
@@ -210,7 +212,7 @@
             <h1 class="hero-title-compact" data-system="Taktspan">Taktspan <span class="accent-text">by SS49.</span></h1>
             <p class="lead">Taktspan is SS49’s custom manufacturing ERP. We map each step from work order to dispatch so your planner can see what passed inspection, what is packed and what is still on hold.</p>
             <div class="hero-actions">
-              <a class="button" href="../#project-enquiry">Discuss Taktspan</a>
+              <a class="button" href="#walkthrough">Try a Taktspan order</a>
               <a class="button-secondary" href="../projects/#triveni-wire">View Triveni Wire</a>
             </div>
           </div>
@@ -221,6 +223,41 @@
               <div><strong>A partial delivery</strong><span>A customer orders 1,000 parts. The line makes 900 and quality holds 40. That leaves 860 available, before packing or allocation to another order.</span></div>
             </div>
           </aside>
+        </div>
+      </section>
+      <section class="section-frame system-tour" id="walkthrough" aria-labelledby="tour-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Taktspan / Interactive example</span>
+            <h2 id="tour-title" class="headline-lg">How much can you dispatch?</h2>
+            <p>Illustrative order for 1,000 parts. Change the output, inspection hold or shipment to see what remains. This is not a Triveni Wire screen.</p>
+          </div>
+          <form class="order-model" aria-label="1,000-part order calculator" hidden>
+            <div class="order-controls">
+              <label>Produced <output for="made">900</output>
+                <input id="made" type="range" min="0" max="1000" value="900">
+              </label>
+              <label>On quality hold <output for="hold">40</output>
+                <input id="hold" type="range" min="0" max="900" value="40">
+              </label>
+              <label>Dispatched <output for="sent">800</output>
+                <input id="sent" type="range" min="0" max="860" value="800">
+              </label>
+              <button class="button-secondary" type="reset">Reset example</button>
+            </div>
+            <div class="hero-panel">
+              <span class="eyebrow">Order balance / 1,000 parts</span>
+              <h3 class="headline-md" aria-live="polite"></h3>
+              <div class="order-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <dl>
+                <div><dt>Dispatched</dt><dd></dd></div>
+                <div><dt>Ready to dispatch</dt><dd></dd></div>
+                <div><dt>On quality hold</dt><dd></dd></div>
+                <div><dt>Still to produce</dt><dd></dd></div>
+              </dl>
+              <p>Production limits the hold quantity. Only parts released by quality can ship.</p>
+            </div>
+          </form>
         </div>
       </section>
       <section class="section-frame">
@@ -273,9 +310,9 @@
             <div>
               <span class="eyebrow">Next step</span>
               <h2 class="headline-md">Bring one work order.</h2>
-              <p>Remove customer details and show us how your team records output, holds and dispatch today.</p>
+              <p>We map a work order, build the inspection and dispatch rules and connect your stock records. We test on one line before rollout and refine the workflow with supervisors. <a href="../process/">Our implementation process</a>.</p>
             </div>
-            <a class="button" href="../#project-enquiry">Contact SS49</a>
+            <a class="button" href="../#project-enquiry">Discuss Taktspan</a>
           </div>
         </div>
       </section>

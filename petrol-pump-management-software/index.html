@@ -16,6 +16,8 @@
   <link rel="manifest" href="/manifest.json?v=20261006-ss49">
   <link rel="stylesheet" href="../assets/css/main.css?v=20261006-enterprise">
   <link rel="stylesheet" href="../assets/css/enterprise.css?v=20261105-coral-accents">
+  <link rel="stylesheet" href="../assets/css/system-tour.css?v=1">
+  <script defer src="../assets/js/system-tour.js?v=1"></script>
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Litreloom | Petrol Pump Management Software | SS49 D1T1TECH">
@@ -210,7 +212,7 @@
             <h1 class="hero-title-compact" data-system="Litreloom">Litreloom <span class="accent-text">by SS49.</span></h1>
             <p class="lead">Litreloom is SS49’s custom petrol pump management system. We connect meter readings, sales and collections so station managers can close each shift and owners can review discrepancies across stations.</p>
             <div class="hero-actions">
-              <a class="button" href="../#project-enquiry">Discuss Litreloom</a>
+              <a class="button" href="#walkthrough">Explore Litreloom</a>
               <a class="button-secondary" href="../projects/#tuljai-petroleum">View Tuljai Petroleum</a>
             </div>
           </div>
@@ -221,6 +223,52 @@
               <div><strong>A shift close</strong><span>A sale paid by UPI contributes to revenue but adds no notes to the till. A cash expense reduces the till without reducing fuel sales. Keeping these separate makes a difference easier to explain.</span></div>
             </div>
           </aside>
+        </div>
+      </section>
+      <section class="section-frame system-tour" id="walkthrough" aria-labelledby="tour-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Litreloom / Screen walkthrough</span>
+            <h2 id="tour-title" class="headline-lg">Can the manager close the shift?</h2>
+            <p>Tuljai Petroleum · Redacted station manager and owner screens. Follow a shift from the first meter entry to the owner’s review.</p>
+          </div>
+          <div class="tour-gallery">
+            <figure id="stage-1" data-step="Meter readings">
+              <a href="../assets/images/projects-tuljai-manager-meter-stock-20261126-redacted.png" target="_blank" rel="noopener">
+                <img src="../assets/images/projects-tuljai-manager-meter-stock-20261126-redacted.png" alt="Station manager · Meter and stock screen" loading="lazy" decoding="async">
+                <span>Enlarge screen &#8599;</span>
+              </a>
+              <figcaption><strong>Station manager · Meter and stock</strong> Check opening and closing readings for each nozzle. A wrong closing figure changes the sales total before any cash is counted.</figcaption>
+            </figure>
+            <figure id="stage-2" data-step="Collections">
+              <a href="../assets/images/projects-tuljai-manager-collections-20261126-redacted.png" target="_blank" rel="noopener">
+                <img src="../assets/images/projects-tuljai-manager-collections-20261126-redacted.png" alt="Station manager · Collections screen" loading="lazy" decoding="async">
+                <span>Enlarge screen &#8599;</span>
+              </a>
+              <figcaption><strong>Station manager · Collections</strong> Separate cash from UPI and card receipts. A digital payment counts towards sales but should never be in the till.</figcaption>
+            </figure>
+            <figure id="stage-3" data-step="Expenses">
+              <a href="../assets/images/projects-tuljai-manager-expenses-20261126-redacted.png" target="_blank" rel="noopener">
+                <img src="../assets/images/projects-tuljai-manager-expenses-20261126-redacted.png" alt="Station manager · Expenses screen" loading="lazy" decoding="async">
+                <span>Enlarge screen &#8599;</span>
+              </a>
+              <figcaption><strong>Station manager · Expenses</strong> Record cash paid out during the shift. A missing expense can look like a cash shortage.</figcaption>
+            </figure>
+            <figure id="stage-4" data-step="Daily report">
+              <a href="../assets/images/projects-tuljai-owner-daily-report-20261126-redacted.png" target="_blank" rel="noopener">
+                <img src="../assets/images/projects-tuljai-owner-daily-report-20261126-redacted.png" alt="Owner · Daily report screen" loading="lazy" decoding="async">
+                <span>Enlarge screen &#8599;</span>
+              </a>
+              <figcaption><strong>Owner · Daily report</strong> Compare sales and money received for the station. Check what remains on credit before querying a difference.</figcaption>
+            </figure>
+            <figure id="stage-5" data-step="Exceptions">
+              <a href="../assets/images/projects-tuljai-owner-exceptions-20261126-redacted.png" target="_blank" rel="noopener">
+                <img src="../assets/images/projects-tuljai-owner-exceptions-20261126-redacted.png" alt="Owner · Exceptions inbox screen" loading="lazy" decoding="async">
+                <span>Enlarge screen &#8599;</span>
+              </a>
+              <figcaption><strong>Owner · Exceptions inbox</strong> Review flagged entries and decide which discrepancies need a response from the station.</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <section class="section-frame">
@@ -273,9 +321,9 @@
             <div>
               <span class="eyebrow">Next step</span>
               <h2 class="headline-md">Walk us through one shift.</h2>
-              <p>Use a blank closing sheet to show how your station handles payments, credit, expenses and handover.</p>
+              <p>We trace a shift with your manager, build the closing checks and connect your collection records. We compare the first live close with your existing sheet and refine exception rules with the owner. <a href="../process/">Our implementation process</a>.</p>
             </div>
-            <a class="button" href="../#project-enquiry">Contact SS49</a>
+            <a class="button" href="../#project-enquiry">Request a Litreloom walkthrough</a>
           </div>
         </div>
       </section>
