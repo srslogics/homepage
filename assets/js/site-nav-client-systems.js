@@ -36,16 +36,16 @@
       const link = document.createElement("a");
       const url = new URL(path, siteRoot);
       const targetPath = url.pathname.replace(/\/index\.html$/, "/");
-      const isCaseStudy = label === "Systems" && (
-        currentPath.includes("/case-studies/") || currentPath.includes("/client-reviews/")
+      const isSystem = label === "Systems" && (
+        main?.querySelector("h1[data-system]") || currentPath.includes("/case-studies/") || currentPath.includes("/client-reviews/")
       );
-      const isService = label === "Capabilities" && /\/(?:manufacturing-erp-software|petrol-pump-management-software|education-management-software-nagpur|business-data-analysis-systems|custom-software-development-dubai|internal-business-software-uae|workflow-automation-software-dubai)\/$/.test(currentPath);
+      const isService = label === "Capabilities" && /\/(?:custom-software-development-dubai|internal-business-software-uae|workflow-automation-software-dubai)\/$/.test(currentPath);
       const isCompany = label === "Company" && /\/(?:careers|regions|uk|us|uae|raipur|nagpur-custom-software-company)\/$/.test(currentPath);
 
       link.href = url.href;
       link.textContent = label;
 
-      if ((!url.hash && currentPath === targetPath) || isCaseStudy || isService || isCompany) {
+      if ((!url.hash && currentPath === targetPath) || isSystem || isService || isCompany) {
         link.setAttribute("aria-current", "page");
       }
 

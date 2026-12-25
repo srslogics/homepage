@@ -89,6 +89,7 @@ def sync(source):
     canonical = re.search(r'rel="canonical" href="([^"]+)"', source).group(1)
     language = re.search(r'<html lang="([^"]+)"', source).group(1)
     content = Content(source)
+    system = next((h.attrs["data-system"] for h in content.find("h1") if "data-system" in h.attrs), None)
     services = content.services(canonical)
     preview = content.preview(canonical)
     nodes = [json.loads(m.group(1)) for m in SCHEMA.finditer(source)]
@@ -97,6 +98,8 @@ def sync(source):
         if node.get("@type") == "FAQPage" or node.get("@id") == ORIGIN + "/#organization":
             continue
         node = company_references(node)
+        if system and node.get("@id") == canonical + "#service":
+            node.update(name=system, description=description, url=canonical)
         if node.get("@id") == ORIGIN + "/about/#founder":
             node["url"] = node["@id"]
         if node.get("@type") == "OfferCatalog" and services:

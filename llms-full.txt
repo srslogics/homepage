@@ -30,6 +30,15 @@ Brief reviewed: 2026-12-26. Supplementary summary; use the linked public pages a
 
 SS49 D1T1TECH builds and implements custom operational software for education, petroleum, manufacturing and other industries from Nagpur, India.
 
+## SS49 systems
+
+SS49 builds Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
+
+- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.
+- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Manufacturing ERP software.
+- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Petrol pump management software.
+- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Business data analysis systems.
+
 ## Core service categories
 
 - Custom applications and digital products
@@ -136,12 +145,12 @@ SS49 D1T1TECH builds custom software for education, petroleum and manufacturing.
 
 Explore custom software with SS49 D1T1TECH and prepare a project brief around your goals, your team, and your requirements.
 
-### [Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
+### [Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
 
-SS49 D1T1TECH builds business data analysis systems that improve internal visibility, reporting clarity, and decisions using company data.
+Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.
 
-- What is a business data analysis system?
-  A business data analysis system is a client-specific software layer that helps a company structure, review, interpret, and use its own internal data more effectively.
+- What is Siftoryn?
+  Siftoryn is a custom business data analysis system from SS49. We agree on how each metric is calculated, connect the relevant records and build reports that show where a figure came from.
 - Who is this service for?
   This service is for businesses that already have operational data but lack clear reporting, internal visibility, or a usable decision-support system.
 - What problem does SS49 D1T1TECH solve here?
@@ -190,12 +199,12 @@ Custom software development in Dubai for approvals, reporting, dashboards, recor
 - What happens before development starts?
   We review a real task with your team, check existing data and integrations, and agree who will test and approve the first release. See our delivery process.
 
-### [Education Management Software in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/education-management-software-nagpur/)
+### [Bellquire | Education Management Software in Nagpur | SS49](https://ss49d1t1tech.in/education-management-software-nagpur/)
 
-Custom education management software for Nagpur schools, colleges and universities. Explore admissions, fees, reporting and apps for teachers, students and parents.
+Bellquire by SS49 is custom education management software for Nagpur schools, colleges and universities. Explore admissions, fees, attendance and parent apps.
 
-- Who is this education management software for?
-  This service is for schools, colleges, universities, and private education groups that need stronger control across admissions, fee workflows, records, approvals, reporting, and internal administration.
+- Who is Bellquire for?
+  SS49 designs Bellquire for schools, colleges, universities and education groups. A preschool may prioritise daily updates for families, while a college may need department approvals and examination records.
 - Can a preschool connect teachers and families?
   Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across seven centres.
 - When does a school need a custom ERP?
@@ -220,13 +229,13 @@ Internal business software for UAE companies that need better approvals, cleaner
 - What is the best starting point?
   The best starting point is a proper requirement review so the business can decide whether it needs a focused workflow layer, reporting layer, or broader internal platform.
 
-### [Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+### [Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
 
-SS49 D1T1TECH builds custom ERP software for manufacturers in India. Plan production orders, material tracking, quality checks and dispatch around your plant.
+Taktspan is SS49’s custom manufacturing ERP software for production planning, material tracking, inspection and dispatch. Follow a work order through the plant.
 
 - Can we keep our accounting software?
   Yes, if it supports a suitable export or API. We check how item codes, units and invoices match before proposing an integration.
-- Can we start with one line?
+- Can we start Taktspan on one production line?
   Yes. Choose a work order with a partial shipment or rejection. We can map it with the operator, quality lead and dispatcher before adding more lines.
 - What determines the cost of a manufacturing ERP?
   The estimate depends on sites, product variants, approval rules, historical data and machine connections. See our pricing guide for indicative ranges.
@@ -242,12 +251,12 @@ Nagpur custom software company building internal platforms, finance dashboards, 
 - When is custom software better than a generic SaaS product?
   Custom software is a better fit when the business has its own operating logic, approvals, reporting needs, data structure, stock movement, or workflow requirements that generic SaaS tools cannot match properly.
 
-### [Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
+### [Litreloom | Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
 
-SS49 D1T1TECH builds petrol pump software for station managers and owners. See how Tuljai Petroleum connects shift records, collections and daily reports.
+Litreloom is SS49’s custom petrol pump management software. Explore shift reconciliation, fuel sales, collections and owner reporting with the Tuljai example.
 
-- Does the owner need the manager’s login?
-  No. Tuljai has separate apps for station managers and owners. A new station can define which entries each role may create, review or approve.
+- Can Litreloom give owners and managers separate access?
+  Yes. SS49 builds access around each role. At Tuljai Petroleum, managers record shift activity in one app and owners review reports and payables in another.
 - Can we track more than one petrol pump?
   Yes. We can organise shifts, deliveries and expenses by location so the owner can review each station separately before comparing totals.
 - Can the software read meters automatically?

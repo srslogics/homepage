@@ -7,6 +7,23 @@ from sync_search_metadata import ORIGIN, ROOT, SCHEMA, company_references, quest
 
 
 class SearchMetadataTest(unittest.TestCase):
+    def test_system_links_and_search_identity(self):
+        home = Content((ROOT / "index.html").read_text())
+        systems = {n.attrs["href"]: n for n in home.find("a") if "data-service" in n.attrs}
+        self.assertEqual(len(systems), 4)
+        for path, row in systems.items():
+            name = next(n.text() for n in row.walk() if n.tag == "h3")
+            source = (ROOT / path / "index.html").read_text()
+            page = Content(source)
+            self.assertIn(name, page.find("h1")[0].text())
+            nodes = [json.loads(m.group(1)) for m in SCHEMA.finditer(source)]
+            service = next(n for n in nodes if n["@type"] == "Service")
+            self.assertEqual(service["name"], name)
+            self.assertEqual(service["url"], ORIGIN + "/" + path)
+            self.assertIn(name, service["description"])
+            self.assertTrue(any(name in a["name"] for n in nodes if n["@type"] == "FAQPage"
+                                for a in n["mainEntity"]))
+
     def test_brief_refresh_preserves_intro_and_removes_stale_entries(self):
         pages = {ORIGIN + "/example/": ("Example", "Description", [("Who?", "Staff.")])}
         for expanded in (True, False):

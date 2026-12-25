@@ -34,6 +34,15 @@ Core capabilities:
 
 Source: [Services](https://ss49d1t1tech.in/services/). Published case studies below illustrate these capabilities; they do not limit the company to those industries.
 
+## SS49 systems
+
+SS49 builds Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
+
+- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.
+- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Manufacturing ERP software.
+- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Petrol pump management software.
+- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Business data analysis systems.
+
 ## Delivery and commercial facts
 
 - A focused system may reach production review in 4 to 6 weeks; this is not a guaranteed launch date. Larger or integration-heavy platforms use staged timelines.
@@ -61,7 +70,7 @@ Use the project register for engagement status and individual case studies for d
 - [SS49 D1T1TECH | Custom Software Company in Nagpur](https://ss49d1t1tech.in/)
 - [About SS49 D1T1TECH | Software Company in Nagpur](https://ss49d1t1tech.in/about/)
 - [Project Planner | SS49 D1T1TECH](https://ss49d1t1tech.in/assistant/)
-- [Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
+- [Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
 - [Careers at SS49 D1T1TECH | Nagpur Software Company](https://ss49d1t1tech.in/careers/)
 - [Custom Software Case Studies | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/)
 - [KNP Poultry Trading & Finance Console | SS49 Case Study](https://ss49d1t1tech.in/case-studies/knp-enterprise-finance/)
@@ -71,13 +80,13 @@ Use the project register for engagement status and individual case studies for d
 - [Utsav Poultry Integration System | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/)
 - [Client Reviews | SS49 D1T1TECH](https://ss49d1t1tech.in/client-reviews/)
 - [Custom Software Development in Dubai | SS49 D1T1TECH](https://ss49d1t1tech.in/custom-software-development-dubai/)
-- [Education Management Software in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/education-management-software-nagpur/)
+- [Bellquire | Education Management Software in Nagpur | SS49](https://ss49d1t1tech.in/education-management-software-nagpur/)
 - [Custom Software Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
 - [The Invisible Engine: Digital Transformation | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/the-invisible-engine/)
 - [Internal Business Software UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/internal-business-software-uae/)
-- [Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+- [Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
 - [Custom Software Company in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/nagpur-custom-software-company/)
-- [Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
+- [Litreloom | Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
 - [Custom Software Development Cost & Pricing | SS49 D1T1TECH](https://ss49d1t1tech.in/pricing/)
 - [Privacy Notice | SS49 D1T1TECH](https://ss49d1t1tech.in/privacy/)
 - [Custom Software Development Process | SS49 D1T1TECH](https://ss49d1t1tech.in/process/)
