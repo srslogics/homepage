@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../assets/css/enterprise.css?v=20261105-coral-accents">
   <link rel="stylesheet" href="../assets/css/system-tour.css?v=1">
   <script defer src="../assets/js/system-tour.js?v=1"></script>
+  <link rel="stylesheet" href="../assets/css/atlas.css?v=4">
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH">
@@ -216,7 +217,29 @@
               <a class="button-secondary" href="../projects/#triveni-wire">View Triveni Wire</a>
             </div>
           </div>
-          <aside class="hero-panel">
+          <a class="product-screen" href="#walkthrough">
+            <div class="preview-order">
+                  <div class="preview-caption">Work order / 1,000 parts <span>Illustrative</span></div>
+                  <div class="preview-total">200 <em>outstanding</em></div>
+                  <svg viewBox="0 0 500 100" aria-hidden="true">
+                    <defs>
+                      <pattern id="parts" width="10" height="5" patternUnits="userSpaceOnUse">
+                        <rect width="8" height="3.5" rx=".65" fill="white"/>
+                      </pattern>
+                      <mask id="part-grid"><rect width="500" height="100" fill="url(#parts)"/></mask>
+                    </defs>
+                    <g mask="url(#part-grid)">
+                      <rect width="400" height="100" fill="#88b9cb"/>
+                      <rect x="400" width="30" height="100" fill="#f4ede0"/>
+                      <rect x="430" width="20" height="100" fill="#ff6b5b"/>
+                      <rect x="450" width="50" height="100" fill="#536583"/>
+                    </g>
+                  </svg>
+                  <div class="preview-key"><span>800 shipped</span><span>60 ready</span><span>40 held</span><span>100 to make</span></div>
+                </div>
+            <span class="screen-label">Taktspan / Order calculator <span aria-hidden="true">&#8600;</span></span>
+          </a>
+          <aside class="hero-panel implementation-note">
             <div class="panel-caption"><span>Project</span><span>Triveni Wire</span></div>
             <div class="mini-stack">
               <div><strong>SS49’s work</strong><span>SS49 is developing a custom manufacturing ERP for Triveni Wire Private Limited. The workflow below illustrates a possible scope for another plant, not a list of features deployed at Triveni.</span></div>

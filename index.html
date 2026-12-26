@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261006-ss49">
   <link rel="manifest" href="/manifest.json?v=20261006-ss49">
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/home.css?v=20261226-brief">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261226-blue">
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="SS49 D1T1TECH | Custom Software Company in Nagpur">
   <meta property="og:description" content="SS49 D1T1TECH builds custom software for education, petroleum and manufacturing. Based in Nagpur, India, serving clients in India, the UAE, UK and USA.">
@@ -313,29 +313,85 @@
       </div>
     </header>
     <main id="main-content">
-      <section class="enterprise-hero home-palette-hero" aria-labelledby="home-title">
+      <section class="enterprise-hero launch" aria-labelledby="home-title">
         <div class="container">
-          <div class="hero-masthead"><span class="eyebrow">Operational Software</span><span class="masthead-location">Nagpur, India / Working internationally</span></div>
           <div class="enterprise-intro">
-            <h1 id="home-title">Your business.<br>Your ambition.<br><span>Built into software.</span></h1>
             <div class="enterprise-intro-copy">
-              <p class="lead">SS49 builds operational software around how your teams work. From school admissions to fuel station shift closures and factory dispatch, we connect the people, records and approvals behind each step.</p>
+              <span class="eyebrow">Operational software</span>
+              <h1 id="home-title">Your business.<br>Your ambition.<br><span>Built into software.</span></h1>
+              <p class="lead">SS49 builds custom software that connects the people, records and decisions behind your daily operations.</p>
               <div class="hero-action-row">
-                <a class="button" href="https://calendly.com/shubhamsinghvr/strategy-call" target="_blank" rel="noopener">Book a walkthrough <span aria-hidden="true">&#8599;</span></a>
-                <a class="text-link" href="#systems">Explore our systems <span aria-hidden="true">&#8595;</span></a>
+                <a class="button" href="#systems">Explore systems <span aria-hidden="true">&#8595;</span></a>
+                <a class="text-link" href="#selected-work">View client work <span aria-hidden="true">&#8599;</span></a>
               </div>
             </div>
+            <a class="stack-art" href="services/#architecture" aria-label="Explore how our systems work"></a>
           </div>
-          <div class="hero-proof-rail">
-            <p class="delivery-proof">Custom software from Nagpur. <strong>Implemented with your team.</strong></p>
-            <a href="services/">Explore our capabilities <span aria-hidden="true">&#8599;</span></a>
+          <nav class="product-line" aria-label="Systems by industry">
+            <a href="education-management-software-nagpur/"><span><small>Education</small>Bellquire</span><b aria-hidden="true">&#8599;</b></a>
+            <a href="manufacturing-erp-software/"><span><small>Manufacturing</small>Taktspan</span><b aria-hidden="true">&#8599;</b></a>
+            <a href="petrol-pump-management-software/"><span><small>Petroleum</small>Litreloom</span><b aria-hidden="true">&#8599;</b></a>
+            <a href="business-data-analysis-systems/"><span><small>Intelligence</small>Siftoryn</span><b aria-hidden="true">&#8599;</b></a>
+          </nav>
+        </div>
+      </section>
+      <section id="systems" class="enterprise-capabilities section-frame">
+        <div class="container">
+          <div class="section-heading-row">
+            <div><span class="eyebrow">01 / Systems</span><h2 class="headline-lg">Four systems.<br>Your workflow.</h2></div>
+            <div class="section-aside"><p>We build each system around your team’s roles, records and approvals. Your project can be in a different industry.</p><a class="text-link" href="services/#architecture">Explore system architecture &#8599;</a></div>
+          </div>
+          <div class="systems-lab">
+            <div class="system-preview" aria-label="Explore software by industry" role="group">
+              <div class="preview-options" hidden></div>
+              <a class="preview-scene" data-industry="Manufacturing" href="manufacturing-erp-software/#walkthrough">
+                <div class="preview-order">
+                  <div class="preview-caption">Work order / 1,000 parts <span>Illustrative</span></div>
+                  <div class="preview-total">200 <em>outstanding</em></div>
+                  <svg viewBox="0 0 500 100" aria-hidden="true">
+                    <defs>
+                      <pattern id="parts" width="10" height="5" patternUnits="userSpaceOnUse">
+                        <rect width="8" height="3.5" rx=".65" fill="white"/>
+                      </pattern>
+                      <mask id="part-grid"><rect width="500" height="100" fill="url(#parts)"/></mask>
+                    </defs>
+                    <g mask="url(#part-grid)">
+                      <rect width="400" height="100" fill="#88b9cb"/>
+                      <rect x="400" width="30" height="100" fill="#f4ede0"/>
+                      <rect x="430" width="20" height="100" fill="#ff6b5b"/>
+                      <rect x="450" width="50" height="100" fill="#536583"/>
+                    </g>
+                  </svg>
+                  <div class="preview-key"><span>800 shipped</span><span>60 ready</span><span>40 held</span><span>100 to make</span></div>
+                </div>
+                <div class="preview-link"><strong>Taktspan</strong>Try the order calculator &#8599;</div>
+              </a>
+              <a hidden class="preview-scene" data-industry="Education" href="education-management-software-nagpur/#walkthrough">
+                <img src="assets/images/projects-octominds-family-today-20261126-redacted.png" width="3360" height="1880" loading="lazy" alt="OctoMinds parent app, Today at School view">
+                <div class="preview-link"><strong>Bellquire</strong>Follow a school day &#8599;</div>
+              </a>
+              <a hidden class="preview-scene" data-industry="Petroleum" href="petrol-pump-management-software/#walkthrough">
+                <img src="assets/images/projects-tuljai-owner-overview-20261126-redacted.png" width="3360" height="1880" loading="lazy" alt="Tuljai Petroleum owner overview with private data obscured">
+                <div class="preview-link"><strong>Litreloom</strong>Review a shift &#8599;</div>
+              </a>
+              <a hidden class="preview-scene" data-industry="Analytics" href="business-data-analysis-systems/#walkthrough">
+                <img src="assets/images/projects-knp-analytics-trends.jpg" width="1800" height="1014" loading="lazy" alt="Reporting example from KNP Signature showing sales and purchase trends">
+                <div class="preview-link"><strong>Siftoryn</strong>Explore KNP reporting &#8599;</div>
+              </a>
+            </div>
+          <div class="capability-register">
+            <a id="custom-applications" data-service href="education-management-software-nagpur/"><span class="capability-index">01</span><div><h3>Bellquire</h3><p>Education: connect admissions, fees and classroom updates across your school.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+            <a id="connected-operations" data-service href="manufacturing-erp-software/"><span class="capability-index">02</span><div><h3>Taktspan</h3><p>Manufacturing: track production, inspection and dispatch for each order.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+            <a id="integrations-automation" data-service href="petrol-pump-management-software/"><span class="capability-index">03</span><div><h3>Litreloom</h3><p>Petroleum: reconcile each shift’s collections with fuel sales.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+            <a id="data-decision-tools" data-service href="business-data-analysis-systems/"><span class="capability-index">04</span><div><h3>Siftoryn</h3><p>Business intelligence: trace dashboard figures back to their source records.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
+          </div>
           </div>
         </div>
       </section>
       <section class="enterprise-work section-frame home-palette-work" id="selected-work">
         <div class="container">
           <div class="section-heading-row">
-            <div><span class="eyebrow">01 / Client systems</span><h2 class="headline-lg">Our software<br>in operation.</h2></div>
+            <div><span class="eyebrow">02 / Client work</span><h2 class="headline-lg">Software in the field.</h2></div>
             <div class="section-aside"><p>Follow a fuel station shift, a school day or a sale at the counter. Each system shows its current delivery stage.</p><a class="text-link" href="projects/">Explore all systems <span aria-hidden="true">&#8599;</span></a><br><a class="text-link" href="projects/#new-projects">See project announcements <span aria-hidden="true">&#8599;</span></a></div>
           </div>
           <p class="work-scroll-hint" id="work-scroll-hint">Scroll sideways or swipe to explore the projects. Use arrow keys when this gallery is focused.</p>
@@ -545,17 +601,6 @@
           </div>
         </div>
       </section>
-      <section id="systems" class="enterprise-capabilities section-frame">
-        <div class="container capabilities-layout">
-          <div class="capabilities-heading"><span class="eyebrow">02 / SS49 systems</span><h2 class="headline-lg">Four systems.<br>Your workflow.</h2><p>We build each system around your team’s roles, records and approvals. Your project can be in a different industry.</p><a class="text-link" href="services/#architecture">Explore system architecture <span aria-hidden="true">&#8599;</span></a></div>
-          <div class="capability-register">
-            <a id="custom-applications" data-service href="education-management-software-nagpur/"><span class="capability-index">01</span><div><h3>Bellquire</h3><p>Education: connect admissions, fees and classroom updates across your school.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
-            <a id="connected-operations" data-service href="manufacturing-erp-software/"><span class="capability-index">02</span><div><h3>Taktspan</h3><p>Manufacturing: track production, inspection and dispatch for each order.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
-            <a id="integrations-automation" data-service href="petrol-pump-management-software/"><span class="capability-index">03</span><div><h3>Litreloom</h3><p>Petroleum: reconcile each shift’s collections with fuel sales.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
-            <a id="data-decision-tools" data-service href="business-data-analysis-systems/"><span class="capability-index">04</span><div><h3>Siftoryn</h3><p>Business intelligence: trace dashboard figures back to their source records.</p></div><span class="row-arrow" aria-hidden="true">&#8599;</span></a>
-          </div>
-        </div>
-      </section>
       <section class="enterprise-approach section-frame">
         <div class="container">
           <div class="section-heading-row"><div><span class="eyebrow">03 / How we work</span><h2 class="headline-lg">Implementation<br>and adoption.</h2></div><div class="section-aside"><p>Start with a task your team handles every day. Shubham works with the people doing it to define what a successful rollout looks like.</p><a class="text-link" href="process/">Our delivery process <span aria-hidden="true">&#8599;</span></a></div></div>
@@ -690,6 +735,7 @@
     </footer>
   </div>
   <script src="assets/js/site-nav-client-systems.js?v=20261226-ecosystem"></script>
+  <script src="assets/js/system-preview.js?v=2" defer></script>
   <script src="assets/js/project-enquiry.js?v=20261226-brief" defer></script>
 </body>
 </html>

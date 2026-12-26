@@ -22,6 +22,7 @@ def build():
             tokens.rstrip(),
             main.rstrip(),
             enterprise.rstrip(),
+            (CSS / "atlas.css").read_text().rstrip(),
             "",
         ]
     )
