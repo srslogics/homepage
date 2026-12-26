@@ -3,7 +3,7 @@
   const siteRoot = script ? new URL("../../", script.src) : new URL("/", window.location.href);
   const main = document.querySelector("main");
   const navItems = [
-    ["Systems", "projects/"],
+    ["Products", "projects/"],
     ["Capabilities", "services/"],
     ["Commercials", "pricing/"],
     ["Company", "about/"],
@@ -38,7 +38,7 @@
       const system = main?.querySelector("h1[data-system]")?.dataset.system;
       if (path === "#project-enquiry" && system) url.searchParams.set("system", system);
       const targetPath = url.pathname.replace(/\/index\.html$/, "/");
-      const isSystem = label === "Systems" && (
+      const isSystem = label === "Products" && (
         main?.querySelector("h1[data-system]") || currentPath.includes("/case-studies/") || currentPath.includes("/client-reviews/")
       );
       const isService = label === "Capabilities" && /\/(?:custom-software-development-dubai|internal-business-software-uae|workflow-automation-software-dubai)\/$/.test(currentPath);

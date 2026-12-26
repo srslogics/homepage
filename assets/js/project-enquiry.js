@@ -25,7 +25,7 @@
     return [
       ["Name", fields.get("name")],
       ["Email", fields.get("email")],
-      ["Industry or focus", industry.value && industry.selectedOptions[0].text],
+      ["Product or focus", industry.value && industry.selectedOptions[0].text],
       ["Operational challenge", fields.get("message")],
       ["Current tools", fields.get("tools")],
       ["First release", priority.value || "Help me decide"]
@@ -34,7 +34,7 @@
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
-    const url = "mailto:founder@ss49d1t1tech.in?subject=Custom%20software%20project%20enquiry&body=" + encodeURIComponent(enquiry());
+    const url = "mailto:founder@ss49d1t1tech.in?subject=SS49%20product%20enquiry&body=" + encodeURIComponent(enquiry());
     if (url.length > 1800) {
       status.textContent = "Your enquiry is too long for a reliable email link. Use Copy enquiry and paste it into an email to founder@ss49d1t1tech.in. Nothing has been sent.";
       return;

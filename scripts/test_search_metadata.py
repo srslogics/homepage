@@ -138,6 +138,17 @@ class SearchMetadataTest(unittest.TestCase):
                 if file != "pricing/index.html":
                     self.assertTrue(any(terms in answer for _, answer in content.questions()))
 
+    def test_product_positioning_and_new_product_path(self):
+        home = (ROOT / "index.html").read_text()
+        self.assertIn('value="Other">New product', home)
+        self.assertIn("Does SS49 build products for other industries?", dict(Content(home).questions()))
+        self.assertIn("?system=Other#project-enquiry", (ROOT / "projects/index.html").read_text())
+        for file in ("index.html", "about/index.html", "llms.txt", "llms-full.txt"):
+            with self.subTest(file=file):
+                source = (ROOT / file).read_text()
+                self.assertIn("technology product company", source)
+                self.assertNotIn("Its four systems are", source)
+
     def test_buyer_guidance_and_cross_industry_positioning(self):
         home = Content((ROOT / "index.html").read_text()).find("main")[0].text()
         self.assertIn("Your project can be in a different industry", home)
