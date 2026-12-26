@@ -36,6 +36,8 @@ Source: [Services](https://ss49d1t1tech.in/services/). Published case studies be
 
 ## SS49 systems
 
+[System architecture](https://ss49d1t1tech.in/services/#architecture) explains how decisions, reports, workflows, applications and data fit together. [Deployment and ownership](https://ss49d1t1tech.in/process/#responsibilities) covers integration, hosting, documentation, access and support. Terms depend on the written agreement.
+
 SS49 builds Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
 
 - [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.

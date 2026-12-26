@@ -35,6 +35,8 @@
     const navLinks = navItems.map(([label, path]) => {
       const link = document.createElement("a");
       const url = new URL(path, siteRoot);
+      const system = main?.querySelector("h1[data-system]")?.dataset.system;
+      if (path === "#project-enquiry" && system) url.searchParams.set("system", system);
       const targetPath = url.pathname.replace(/\/index\.html$/, "/");
       const isSystem = label === "Systems" && (
         main?.querySelector("h1[data-system]") || currentPath.includes("/case-studies/") || currentPath.includes("/client-reviews/")
@@ -109,7 +111,7 @@
       assistantEntry.append(assistantLink);
       footerBottom.append(assistantEntry);
     }
-    const pageLinks = footer.querySelector(".footer-links");
+    const pageLinks = footer.querySelector(".footer-links:not([aria-label])");
     if (pageLinks) {
       [["Delivery process", "process/"], ["Insights", "insights/"], ["Careers", "careers/"]].forEach(([label, path]) => {
         const url = new URL(path, siteRoot).href;

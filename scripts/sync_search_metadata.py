@@ -112,6 +112,8 @@ def sync(source):
         if node.get("@type") == "WebSite":
             node.update(name=BRAND, alternateName=["SS49", "SS49 Tech"], publisher={"@id": ORIGIN + "/#organization"})
         if node.get("@type") in ("WebPage", "AboutPage", "CollectionPage"):
+            if system:
+                node["mainEntity"] = {"@id": canonical + "#service"}
             node.update(name=title, description=description, inLanguage=language,
                         isPartOf={"@id": ORIGIN + "/#website"}, about={"@id": ORIGIN + "/#organization"})
         output.append(node)

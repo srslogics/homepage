@@ -84,9 +84,10 @@ class Content(HTMLParser):
                 continue
             heading = next(n.text() for n in node.walk() if n.tag == "h3")
             description = next(n.text() for n in node.walk() if n.tag == "p")
-            result.append({"@type": "Service", "@id": canonical + "#" + node.attrs["id"],
-                           "name": heading, "description": description,
-                           "url": canonical + "#" + node.attrs["id"]})
+            anchor = canonical + "#" + node.attrs["id"]
+            target = urljoin(canonical, node.attrs["href"]) if node.tag == "a" else anchor
+            result.append({"@type": "Service", "@id": target + "#service" if node.tag == "a" else anchor,
+                           "name": heading, "description": description, "url": target})
         return result
 
     def preview(self, canonical):

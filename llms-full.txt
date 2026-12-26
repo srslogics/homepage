@@ -32,6 +32,8 @@ SS49 D1T1TECH builds and implements custom operational software for education, p
 
 ## SS49 systems
 
+[System architecture](https://ss49d1t1tech.in/services/#architecture) explains how decisions, reports, workflows, applications and data fit together. [Deployment and ownership](https://ss49d1t1tech.in/process/#responsibilities) covers integration, hosting, documentation, access and support. Terms depend on the written agreement.
+
 SS49 builds Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
 
 - [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.
@@ -117,12 +119,14 @@ Use the project register for engagement status and individual case studies for d
 
 SS49 D1T1TECH builds custom software for education, petroleum and manufacturing. Based in Nagpur, India, serving clients in India, the UAE, UK and USA.
 
+- Which SS49 system fits my industry?
+  Start with Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum or Siftoryn for operational intelligence across industries. Each implementation follows your workflows and access rules.
 - Where does SS49 D1T1TECH work?
   From Nagpur, India. We are available for projects in India, the UAE, the United Kingdom, and the United States.
 - How long does delivery usually take?
   A focused first release may reach production review in 4 to 6 weeks. Larger platforms use staged timelines.
 - Is support included after launch?
-  Proposals can include 6 months of post-launch maintenance. The covered services, response route, and exclusions are stated in the project agreement. See our delivery and support process.
+  Proposals can include 6 months of post-launch maintenance. The covered services, response route, and exclusions are stated in the project agreement. Review deployment, ownership and support responsibilities.
 - Why not use generic SaaS?
   Use ready-made SaaS when it fits. Custom software becomes useful when your roles, approvals, data, or operating rules do not. Compare the options in our custom software decision guide.
 - Can I see software you have delivered?
@@ -287,6 +291,16 @@ How SS49 D1T1TECH handles enquiry, scheduling, project, and website information 
 
 Explore the SS49 D1T1TECH delivery process from discovery and scope through milestone reviews, QA, acceptance, handover, and post-launch support.
 
+- Who can access operational data?
+  Identify sensitive records, access by role and who can approve or revoke access. Specify export rights, retention and recovery responsibilities. Review our security approach and website privacy notice.
+- Where will the system run?
+  Review existing infrastructure and hosting constraints first. Confirm whether your environment or a hosted deployment fits, who controls the accounts and who handles costs, backups and recovery.
+- What can connect to our existing software?
+  Check available APIs, export formats, permissions and third-party charges. Agree how to test imports, handle duplicates and resolve failed updates before including an integration in scope.
+- What will we own at handover?
+  Specify rights to source code, data exports, documentation and third-party licences in the agreement. Name the people receiving administrative access and list the handover materials they need.
+- How do we plan for changes after launch?
+  Separate maintenance from new workflows. Agree how to report issues, who responds and how enhancements are estimated. Review cost and support factors before booking the next release.
 - How long does a project usually take at SS49 D1T1TECH?
   A focused system may move from discovery to production review in 4 to 6 weeks. Larger or integration-heavy platforms use staged timelines defined after discovery.
 - What are the main stages in the process?

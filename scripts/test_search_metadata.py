@@ -11,6 +11,7 @@ class SearchMetadataTest(unittest.TestCase):
         home = Content((ROOT / "index.html").read_text())
         systems = {n.attrs["href"]: n for n in home.find("a") if "data-service" in n.attrs}
         self.assertEqual(len(systems), 4)
+        catalog = {item["name"]: item for item in home.services(ORIGIN + "/")}
         for path, row in systems.items():
             name = next(n.text() for n in row.walk() if n.tag == "h3")
             source = (ROOT / path / "index.html").read_text()
@@ -20,6 +21,10 @@ class SearchMetadataTest(unittest.TestCase):
             service = next(n for n in nodes if n["@type"] == "Service")
             self.assertEqual(service["name"], name)
             self.assertEqual(service["url"], ORIGIN + "/" + path)
+            self.assertEqual(service["@id"], catalog[name]["@id"])
+            self.assertEqual(service["url"], catalog[name]["url"])
+            webpage = next(n for n in nodes if n["@type"] == "WebPage")
+            self.assertEqual(webpage["mainEntity"]["@id"], service["@id"])
             self.assertIn(name, service["description"])
             self.assertTrue(any(name in a["name"] for n in nodes if n["@type"] == "FAQPage"
                                 for a in n["mainEntity"]))

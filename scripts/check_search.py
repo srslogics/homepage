@@ -49,7 +49,7 @@ class Document(HTMLParser):
         if tag == "h1":
             self.heading = []
         if "data-service" in attrs:
-            self.service = {"id": attrs["id"], "h3": [], "p": []}
+            self.service = {"id": attrs["id"], "href": attrs.get("href"), "h3": [], "p": []}
             self.service_tag = tag
         if self.service is not None and tag in ("h3", "p"):
             self.service_field = tag
@@ -145,7 +145,8 @@ def main():
             assert len(catalogs) == 1, f"{file}: service catalog missing"
             actual = [x["itemOffered"] for x in catalogs[0]["itemListElement"]]
             assert [(x["name"], x["description"], x["url"]) for x in actual] == [
-                (x["h3"], x["p"], expected + "#" + x["id"]) for x in page.services], f"{file}: visible service parity"
+                (x["h3"], x["p"], urljoin(expected, x["href"] or "#" + x["id"]))
+                for x in page.services], f"{file}: visible service parity"
         for node in walk(nodes):
             assert node.get("@type") not in ("AggregateRating", "Review"), f"{file}: no invented ratings"
             if node.get("@type") == "Article":
