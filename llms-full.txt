@@ -156,11 +156,11 @@ Plan a new software product or an existing product rollout with SS49. Outline yo
 Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.
 
 - What is Siftoryn?
-  Siftoryn is a custom business data analysis system from SS49. We agree on how each metric is calculated, connect the relevant records and build reports that show where a figure came from.
-- Who is this service for?
-  This service is for businesses that already have operational data but lack clear reporting, internal visibility, or a usable decision-support system.
-- What problem does SS49 D1T1TECH solve here?
-  SS49 D1T1TECH helps businesses move from scattered reports and weak visibility to a clearer internal analysis system built around their own data structure.
+  Siftoryn is SS49’s business data analysis product. It connects operational reports to source records. Your team defines the calculations, reporting periods and data sources.
+- Who uses Siftoryn?
+  Finance and operations teams can use Siftoryn to investigate differences between reports, such as sales booked and payments received.
+- How do we check a report before rollout?
+  Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures.
 
 ### [Careers at SS49 D1T1TECH | Nagpur Software Company](https://ss49d1t1tech.in/careers/)
 
@@ -213,8 +213,8 @@ Bellquire by SS49 is custom education management software for Nagpur schools, co
   SS49 designs Bellquire for schools, colleges, universities and education groups. A preschool may prioritise daily updates for families, while a college may need department approvals and examination records.
 - Can a preschool connect teachers and families?
   Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across seven centres.
-- When does a school need a custom ERP?
-  Test an exception first. At Lakshya, a student withdrawal can change future fees without changing past receipts. If your current system cannot handle rules like these, a custom workflow may help.
+- How do we check whether Bellquire fits our fee rules?
+  Test an exception first. At Lakshya, a student withdrawal can change future fees without changing past receipts. Bring an anonymised example to the walkthrough. We’ll check what Bellquire can handle and identify any changes needed.
 
 ### [Software Product Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
 
@@ -274,8 +274,8 @@ Compare software product implementation and custom software development costs, p
 
 - What is the typical software pricing range at SS49 D1T1TECH?
   India engagements commonly begin within an indicative ₹30,000 to ₹5 lakh range. This is not a fixed package or an upper limit: larger platforms are scoped separately. International work is quoted in GBP, USD, or AED after the requirement, risk, infrastructure, and delivery responsibilities are understood.
-- What affects custom software pricing?
-  Pricing depends on software responsiveness, data movement complexity, local or cloud database setup, workflow depth, and the overall scale of the build.
+- What affects the cost of adopting an SS49 product?
+  The estimate depends on the teams and locations involved, data migration, hosting, integrations and any features that need new development.
 - How are payments usually structured?
   Projects generally follow a three-stage payment structure around contract confirmation, build progress, and final handover. Review our development and acceptance process for the stages behind those milestones.
 - What costs should we consider beyond development?
@@ -306,7 +306,7 @@ Explore the SS49 D1T1TECH delivery process from discovery and scope through mile
 - How long does a project usually take at SS49 D1T1TECH?
   A focused system may move from discovery to production review in 4 to 6 weeks. Larger or integration-heavy platforms use staged timelines defined after discovery.
 - What are the main stages in the process?
-  The usual process includes requirement gathering, planning and design, development, testing, final review, handover, and post-launch support.
+  We compare the product with your workflow, agree on changes, test with users and plan rollout, handover and support.
 - Is support included after launch?
   Proposals can include 6 months of post-launch maintenance. The covered services, response route, and exclusions are stated in the project agreement. Bug-fix coverage is defined before launch. Hosting administration, third-party charges, new features, and support after that period are identified separately.
 

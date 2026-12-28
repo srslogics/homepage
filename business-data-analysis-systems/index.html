@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="../assets/css/enterprise.css?v=20261105-coral-accents">
   <link rel="stylesheet" href="../assets/css/system-tour.css?v=1">
   <script defer src="../assets/js/system-tour.js?v=1"></script>
-  <link rel="stylesheet" href="../assets/css/atlas.css?v=4">
+  <link rel="stylesheet" href="../assets/css/atlas.css?v=4"> <link rel="stylesheet" href="../assets/css/product-explorer.css">
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH">
@@ -158,23 +158,23 @@
       "name": "What is Siftoryn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Siftoryn is a custom business data analysis system from SS49. We agree on how each metric is calculated, connect the relevant records and build reports that show where a figure came from."
+        "text": "Siftoryn is SS49\u2019s business data analysis product. It connects operational reports to source records. Your team defines the calculations, reporting periods and data sources."
       }
     },
     {
       "@type": "Question",
-      "name": "Who is this service for?",
+      "name": "Who uses Siftoryn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This service is for businesses that already have operational data but lack clear reporting, internal visibility, or a usable decision-support system."
+        "text": "Finance and operations teams can use Siftoryn to investigate differences between reports, such as sales booked and payments received."
       }
     },
     {
       "@type": "Question",
-      "name": "What problem does SS49 D1T1TECH solve here?",
+      "name": "How do we check a report before rollout?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SS49 D1T1TECH helps businesses move from scattered reports and weak visibility to a clearer internal analysis system built around their own data structure."
+        "text": "Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures."
       }
     }
   ]
@@ -226,26 +226,50 @@
           <aside class="hero-panel implementation-note">
             <div class="panel-caption">
               <span>Best fit</span>
-              <span>Data-focused delivery</span>
+              <span>Operational reporting</span>
             </div>
             <div class="mini-stack">
               <div>
                 <strong>Ideal for</strong>
-                <span>Companies with scattered data, reporting confusion, or weak visibility into internal performance and process movement.</span>
+                <span>Teams that reconcile figures across branches, spreadsheets or business systems.</span>
               </div>
               <div>
                 <strong>System goal</strong>
-                <span>Turn business data into a usable internal decision-support layer instead of leaving it trapped in files and disconnected records.</span>
+                <span>Follow a reported total back to the transactions that explain it.</span>
               </div>
               <div>
                 <strong>Approach</strong>
-                <span>Requirement-led analysis structure rather than a generic dashboard package.</span>
+                <span>Agree on a calculation and verify it against a period your team has already closed.</span>
               </div>
             </div>
           </aside>
         </div>
       </section>
       <section class="section-frame system-tour" id="walkthrough" aria-labelledby="tour-title">
+        <div class="container product-fit">
+          <div>
+            <span class="eyebrow">Siftoryn / Intelligence</span>
+            <h2>Which records explain the total?</h2>
+            <p>Sales, purchases, balances and the records behind each report.</p>
+            <strong>Set up for your team</strong>
+            <p>Data sources, calculation rules, reporting periods and access by role.</p>
+          </div>
+          <div class="product-example">
+            <span class="eyebrow">Interactive example · Sample data</span>
+            <h3>Where did the increase come from?</h3>
+            <p>Monthly sales rose from ₹8 lakh to ₹9 lakh. Inspect each branch before assuming both grew.</p>
+            <div class="example-options" role="group" aria-label="Where did the increase come from?">
+              <button type="button" aria-pressed="true" aria-controls="result-0">All branches</button>
+              <button type="button" aria-pressed="false" aria-controls="result-1">North</button>
+              <button type="button" aria-pressed="false" aria-controls="result-2">South</button>
+            </div>
+            <div aria-live="polite">
+              <p id="result-0">Up ₹1 lakh overall. The total hides a decline at one branch.</p>
+              <p id="result-1">Up ₹1.5 lakh. Sales rose from ₹5 lakh to ₹6.5 lakh.</p>
+              <p id="result-2">Down ₹50,000. Sales fell from ₹3 lakh to ₹2.5 lakh.</p>
+            </div>
+          </div>
+        </div>
         <div class="container">
           <div class="section-header">
             <span class="eyebrow">Siftoryn / Screen walkthrough</span>
@@ -348,20 +372,20 @@
         <div class="container">
           <div class="section-header">
             <span class="eyebrow">Data system questions</span>
-            <h2 class="headline-lg">What businesses should know before building an internal analysis system.</h2>
+            <h2 class="headline-lg">How Siftoryn fits your reporting process.</h2>
           </div>
           <div class="cards-3">
             <article class="card">
               <h3>What is Siftoryn?</h3>
-              <p>Siftoryn is a custom business data analysis system from SS49. We agree on how each metric is calculated, connect the relevant records and build reports that show where a figure came from.</p>
+              <p>Siftoryn is SS49’s business data analysis product. It connects operational reports to source records. Your team defines the calculations, reporting periods and data sources.</p>
             </article>
             <article class="card">
-              <h3>Who is this service for?</h3>
-              <p>This service is for businesses that already have operational data but lack clear reporting, internal visibility, or a usable decision-support system.</p>
+              <h3>Who uses Siftoryn?</h3>
+              <p>Finance and operations teams can use Siftoryn to investigate differences between reports, such as sales booked and payments received.</p>
             </article>
             <article class="card">
-              <h3>What problem does SS49 D1T1TECH solve here?</h3>
-              <p>SS49 D1T1TECH helps businesses move from scattered reports and weak visibility to a clearer internal analysis system built around their own data structure.</p>
+              <h3>How do we check a report before rollout?</h3>
+              <p>Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures.</p>
             </article>
           </div>
         </div>
@@ -372,7 +396,7 @@
             <div>
               <span class="eyebrow">Review your data environment</span>
               <h2 class="headline-md">Which report is hardest for your team to prepare?</h2>
-              <p>We agree on one metric, build the calculation and connect its source records. We reconcile the report against a known period before rollout, then refine the exceptions your team reviews. <a href="../process/">Our implementation process</a>. <a href="../?system=Siftoryn#project-enquiry">Prepare a Siftoryn brief</a>.</p>
+              <p>We agree on one metric, build the calculation and connect its source records. We reconcile the report against a known period before rollout, then refine the exceptions your team reviews. <a href="../process/">Our implementation process</a>. <a href="../?system=Siftoryn#project-enquiry">Discuss your reporting needs</a>.</p>
             </div>
             <a class="button" href="https://calendly.com/shubhamsinghvr/strategy-call" target="_blank" rel="noopener">Discuss Siftoryn</a>
           </div>
@@ -422,6 +446,6 @@
       <div class="container footer-bottom">© 2026 SS49 D1T1TECH (OPC) PRIVATE LIMITED. CIN: U63119ME2026OPC477598. Technology products from Nagpur, India.</div>
     </footer>
   </div>
-  <script src="../assets/js/site-nav-client-systems.js?v=20261226-products"></script>
+  <script src="../assets/js/product-explorer.js"></script> <script src="../assets/js/site-nav-client-systems.js?v=20261226-products"></script>
 </body>
 </html>

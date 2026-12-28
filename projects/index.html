@@ -16,8 +16,8 @@
   <link rel="manifest" href="/manifest.json?v=20261006-ss49">
   <link rel="stylesheet" href="../assets/css/main.css?v=20261006-enterprise">
   <link rel="stylesheet" href="../assets/css/enterprise.css?v=20261105-coral-accents">
-  <link rel="stylesheet" href="../assets/css/projects.css?v=20261226-systems">
-  <link rel="stylesheet" href="../assets/css/atlas.css?v=4">
+  <link rel="stylesheet" href="../assets/css/projects.css?v=20261228-products">
+  <link rel="stylesheet" href="../assets/css/atlas.css?v=4"> <link rel="stylesheet" href="../assets/css/product-explorer.css">
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Software Products &amp; Implementations | SS49 D1T1TECH">
@@ -232,33 +232,74 @@
             <h1>Our <em>products.</em></h1>
           </div>
           <div>
-            <p>Explore featured products or work with us to build a new one around your organisation.</p>
-            <a class="text-link" href="#directory">View implementations &#8595;</a> <a class="text-link" href="../?system=Other#project-enquiry">Discuss a new product &#8599;</a>
+            <p>Explore each workflow, see what your team can tailor and try an example.</p>
+            <a class="text-link" href="#directory">Customer implementations &#8595;</a>
           </div>
         </div>
-        <div class="folio-grid">
-          <article class="folio-entry">
-            <a class="system-link" href="../education-management-software-nagpur/">
-              <div class="folio-meta">Education</div>
-              <h2>Bellquire <span aria-hidden="true">&#8599;</span></h2>
+        <nav class="product-index" aria-label="Featured products">
+          <a href="#bellquire"><span>01 / Education</span>Bellquire</a>
+          <a href="#litreloom"><span>02 / Petroleum</span>Litreloom</a>
+          <a href="#taktspan"><span>03 / Manufacturing</span>Taktspan</a>
+          <a href="#siftoryn"><span>04 / Intelligence</span>Siftoryn</a>
+        </nav>
+        <article class="product-spread" id="bellquire">
+          <div>
+            <span class="eyebrow">Bellquire / Education</span>
+            <h2>One school day, four perspectives.</h2>
+            <p>The office enrols a student. Teachers record attendance and set work. Students see assignments, while parents follow the day from the family portal.</p>
+            <dl>
+              <dt>Product focus</dt><dd>Admissions, attendance, fees, assignments and family updates.</dd>
+              <dt>Your setup</dt><dd>Campus access, fee exceptions, report cards and attendance devices.</dd>
+            </dl>
+            <div class="spread-actions">
+              <a class="button" href="../education-management-software-nagpur/#walkthrough">Follow the school day &#8594;</a>
+              <a class="text-link" href="../education-management-software-nagpur/">Explore Bellquire &#8599;</a>
+            </div>
+          </div>
+          <figure>
+            <a class="system-link" href="../education-management-software-nagpur/#walkthrough" aria-label="Bellquire: Follow the school day">
               <div class="folio-image"><img src="../assets/images/projects-octominds-family-today-20261126-redacted.png" width="3360" height="1880" loading="eager" alt="OctoMinds parent app, Today at School view"></div>
             </a>
-            <p>Connect admissions, attendance and classroom updates across campuses, from the school office to the family portal.</p>
-            <a class="text-link" href="../case-studies/octominds-preschool/">OctoMinds Preschool case study &#8594;</a>
-          </article>
-          <article class="folio-entry">
-            <a class="system-link" href="../petrol-pump-management-software/">
-              <div class="folio-meta">Petroleum</div>
-              <h2>Litreloom <span aria-hidden="true">&#8599;</span></h2>
+            <figcaption>OctoMinds Preschool · Family portal under review <a href="../case-studies/octominds-preschool/">Read the OctoMinds story &#8599;</a></figcaption>
+          </figure>
+        </article>
+        <article class="product-spread" id="litreloom">
+          <div>
+            <span class="eyebrow">Litreloom / Petroleum</span>
+            <h2>Does the shift balance?</h2>
+            <p>A manager closes the shift. An owner can compare nozzle readings, digital payments, cash and credit before following up on a difference.</p>
+            <dl>
+              <dt>Product focus</dt><dd>Fuel sales, stock movements, collections and shift reconciliation.</dd>
+              <dt>Your setup</dt><dd>Nozzle layout, payment methods, credit rules and who reviews exceptions.</dd>
+            </dl>
+            <div class="spread-actions">
+              <a class="button" href="../petrol-pump-management-software/#walkthrough">Follow a shift &#8594;</a>
+              <a class="text-link" href="../petrol-pump-management-software/">Explore Litreloom &#8599;</a>
+            </div>
+          </div>
+          <figure>
+            <a class="system-link" href="../petrol-pump-management-software/#walkthrough" aria-label="Litreloom: Follow a shift">
               <div class="folio-image"><img src="../assets/images/projects-tuljai-owner-overview-20261126-redacted.png" width="3360" height="1880" loading="eager" alt="Tuljai Petroleum owner overview with private data obscured"></div>
             </a>
-            <p>Follow each shift from opening meter readings to sales, stock reconciliation and the owner’s daily review.</p>
-            <a class="text-link" href="#tuljai-petroleum">Tuljai Petroleum station screens &#8594;</a>
-          </article>
-          <article class="folio-entry">
-            <a class="system-link" href="../manufacturing-erp-software/">
-              <div class="folio-meta">Manufacturing ERP</div>
-              <h2>Taktspan <span aria-hidden="true">&#8599;</span></h2>
+            <figcaption>Tuljai Petroleum · Owner app, redacted <a href="#tuljai-petroleum">View Tuljai screens &#8599;</a></figcaption>
+          </figure>
+        </article>
+        <article class="product-spread" id="taktspan">
+          <div>
+            <span class="eyebrow">Taktspan / Manufacturing</span>
+            <h2>What can ship today?</h2>
+            <p>An order is due, but some finished parts are still on hold. Planners can separate what is ready to ship from what needs inspection or production.</p>
+            <dl>
+              <dt>Product focus</dt><dd>Work orders, output, quality holds and dispatch quantities.</dd>
+              <dt>Your setup</dt><dd>Inspection gates, release authority, stock connections and dispatch rules.</dd>
+            </dl>
+            <div class="spread-actions">
+              <a class="button" href="../manufacturing-erp-software/#order-calculator">Try the order calculator &#8594;</a>
+              <a class="text-link" href="../manufacturing-erp-software/">Explore Taktspan &#8599;</a>
+            </div>
+          </div>
+          <figure>
+            <a class="system-link" href="../manufacturing-erp-software/#order-calculator" aria-label="Taktspan: Try the order calculator">
               <div class="folio-image"><div class="preview-order">
                   <div class="preview-caption">Work order / 1,000 parts <span>Illustrative</span></div>
                   <div class="preview-total">200 <em>outstanding</em></div>
@@ -279,25 +320,37 @@
                   <div class="preview-key"><span>800 shipped</span><span>60 ready</span><span>40 held</span><span>100 to make</span></div>
                 </div></div>
             </a>
-            <p>Track a work order through production, quality checks and dispatch to see what still needs to ship.</p>
-            <a class="text-link" href="../manufacturing-erp-software/#walkthrough">Try the order calculator &#8594;</a>
-          </article>
-          <article class="folio-entry">
-            <a class="system-link" href="../business-data-analysis-systems/">
-              <div class="folio-meta">Operational intelligence</div>
-              <h2>Siftoryn <span aria-hidden="true">&#8599;</span></h2>
+            <figcaption>Sample order · Illustrative quantities</figcaption>
+          </figure>
+        </article>
+        <article class="product-spread" id="siftoryn">
+          <div>
+            <span class="eyebrow">Siftoryn / Intelligence</span>
+            <h2>Which records explain the total?</h2>
+            <p>A sales figure changes. Finance and operations teams can narrow it down to a branch, compare periods and check the underlying entries.</p>
+            <dl>
+              <dt>Product focus</dt><dd>Sales, purchases, balances and the records behind each report.</dd>
+              <dt>Your setup</dt><dd>Data sources, calculation rules, reporting periods and access by role.</dd>
+            </dl>
+            <div class="spread-actions">
+              <a class="button" href="../business-data-analysis-systems/#walkthrough">Trace a sales figure &#8594;</a>
+              <a class="text-link" href="../business-data-analysis-systems/">Explore Siftoryn &#8599;</a>
+            </div>
+          </div>
+          <figure>
+            <a class="system-link" href="../business-data-analysis-systems/#walkthrough" aria-label="Siftoryn: Trace a sales figure">
               <div class="folio-image"><img src="../assets/images/projects-knp-analytics-trends.jpg" width="1800" height="1014" loading="lazy" alt="Reporting example from KNP Signature showing sales and purchase trends"></div>
             </a>
-            <p>Compare sales, purchases and outstanding payments, then trace the figures back to the underlying records.</p>
-            <a class="text-link" href="../case-studies/knp-enterprise-finance/">KNP Enterprises reporting example &#8594;</a>
-          </article>
-        </div>
+            <figcaption>KNP Signature · Related reporting example <a href="../case-studies/knp-enterprise-finance/">Read the KNP story &#8599;</a></figcaption>
+          </figure>
+        </article>
+        <p class="beyond-products">Working in another industry? We also build new products around workflows our current range doesn’t cover. <a class="text-link" href="../?system=Other#project-enquiry">Talk to SS49 &#8599;</a></p>
       </section>
       <section class="section-frame" id="directory">
         <div class="container">
           <div class="section-header">
             <span class="eyebrow">Implementation directory</span>
-            <h2 class="headline-lg">Client <span class="accent-text">projects.</span></h2>
+            <h2 class="headline-lg">Customer <span class="accent-text">implementations.</span></h2>
           </div>
           <div class="region-project-groups">
             <details class="region-projects" id="nagpur-projects" name="client-projects">
@@ -767,6 +820,6 @@
       });
     })();
   </script>
-  <script src="../assets/js/site-nav-client-systems.js?v=20261226-products"></script>
+  <script src="../assets/js/product-explorer.js"></script> <script src="../assets/js/site-nav-client-systems.js?v=20261226-products"></script>
 </body>
 </html>
