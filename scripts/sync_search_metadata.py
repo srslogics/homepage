@@ -8,6 +8,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import urljoin
 from search_content import Content
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +20,22 @@ IMAGE = ORIGIN + "/assets/brand/ss49-mark.png?v=20261007-share"
 FONT = "/assets/fonts/manrope-variable.woff2"
 SCHEMA = re.compile(r'<script type="application/ld\+json">([\s\S]*?)</script>')
 REGIONS = {"en-US": "/us/", "en-GB": "/uk/", "en-AE": "/uae/", "x-default": "/regions/"}
+
+
+def product_list(content, canonical):
+    entries = []
+    for link in content.find("a"):
+        name = link.attrs.get("data-product")
+        if not name:
+            continue
+        url = urljoin(canonical, link.attrs["href"])
+        entries.append({"@type": "ListItem", "position": len(entries) + 1,
+                        "item": {"@type": "SoftwareApplication", "@id": url + "#software",
+                                 "name": name, "url": url, "publisher": {"@id": ORIGIN + "/#organization"}}})
+    if entries:
+        return {"@context": "https://schema.org", "@type": "ItemList",
+                "@id": canonical + "#products", "name": "Featured SS49 products",
+                "itemListElement": entries}
 
 
 def plain(value):
@@ -91,18 +108,24 @@ def sync(source):
     content = Content(source)
     system = next((h.attrs["data-system"] for h in content.find("h1") if "data-system" in h.attrs), None)
     services = content.services(canonical)
+    products = product_list(content, canonical)
     preview = content.preview(canonical)
     nodes = [json.loads(m.group(1)) for m in SCHEMA.finditer(source)]
     output = []
     for node in nodes:
-        if node.get("@type") == "FAQPage" or node.get("@id") == ORIGIN + "/#organization":
+        if node.get("@type") == "FAQPage" or node.get("@id") in (
+                ORIGIN + "/#organization", canonical + "#software", canonical + "#products"):
             continue
         node = company_references(node)
         if system and node.get("@id") == canonical + "#service":
-            node.update(name=system, description=description, url=canonical)
+            node.update(name=system + " implementation", serviceType="Software implementation",
+                        description=f"Setup, workflow review and rollout planning for {system}.",
+                        url=canonical)
         if node.get("@id") == ORIGIN + "/about/#founder":
             node["url"] = node["@id"]
         if node.get("@type") == "OfferCatalog" and services:
+            if all(item["@type"] == "SoftwareApplication" for item in services):
+                node["name"] = "Featured SS49 software products"
             node["itemListElement"] = [
                 {"@type": "Offer", "itemOffered": {**service, "provider": {"@id": ORIGIN + "/#organization"}}}
                 for service in services]
@@ -112,8 +135,6 @@ def sync(source):
         if node.get("@type") == "WebSite":
             node.update(name=BRAND, alternateName=["SS49", "SS49 Tech"], publisher={"@id": ORIGIN + "/#organization"})
         if node.get("@type") in ("WebPage", "AboutPage", "CollectionPage"):
-            if system:
-                node["mainEntity"] = {"@id": canonical + "#service"}
             node.update(name=title, description=description, inLanguage=language,
                         isPartOf={"@id": ORIGIN + "/#website"}, about={"@id": ORIGIN + "/#organization"})
         output.append(node)
@@ -123,6 +144,15 @@ def sync(source):
                        "description": description, "inLanguage": language,
                        "isPartOf": {"@id": ORIGIN + "/#website"},
                        "about": {"@id": ORIGIN + "/#organization"}})
+    if system:
+        features = next(n.text() for n in content.find("p") if "data-features" in n.attrs)
+        output.append({"@context": "https://schema.org", "@type": "SoftwareApplication",
+                       "@id": canonical + "#software", "name": system, "url": canonical,
+                       "applicationCategory": "BusinessApplication", "description": description,
+                       "featureList": features, "publisher": {"@id": ORIGIN + "/#organization"},
+                       "mainEntityOfPage": {"@id": canonical + "#webpage"}})
+    if products:
+        output.append(products)
     output.append(company())
     faq = questions(source)
     if faq:
@@ -133,6 +163,12 @@ def sync(source):
     article = next((n for n in output if n.get("@type") == "Article"), None)
     page = next(n for n in output if n.get("@type") in ("WebPage", "AboutPage", "CollectionPage"))
     page["publisher"] = {"@id": ORIGIN + "/#organization"}
+    if system:
+        page["mainEntity"] = {"@id": canonical + "#software"}
+        page["mentions"] = [{"@id": canonical + "#service"}]
+    if products:
+        page["mainEntity"] = {"@id": products["@id"]}
+        page["mentions"] = [{"@id": canonical + "#itemlist"}]
     if article:
         page["mainEntity"] = {"@id": article["@id"]}
     image = preview if article and preview else {"url": IMAGE, "width": "512", "height": "512", "alt": BRAND + " company logo"}
@@ -172,10 +208,16 @@ def sync(source):
     return source.replace("</head>", "\n".join(tags) + "\n</head>")
 
 
-def sync_brief(source, pages, expanded):
+def sync_brief(source, pages, expanded, products=()):
     # Keep the editorial introduction; rebuild the directory from public pages only.
     heading = "## Public page directory"
-    lines = [source.partition(heading)[0].rstrip(), "", heading, ""]
+    intro = source.partition(heading)[0].rstrip()
+    for product in products:
+        url = product["url"]
+        link = f"- [{product['name']}]({url}): "
+        intro = re.sub("^" + re.escape(link) + ".*$",
+                       lambda _: link + product["featureList"], intro, flags=re.M)
+    lines = [intro, "", heading, ""]
     for url, (title, description, answers) in sorted(pages.items()):
         link = f"[{title}]({url})"
         if not expanded:
@@ -206,13 +248,15 @@ def main():
             raise ValueError(f"Invalid sitemap URL: {url}")
         files.append(url.removeprefix(ORIGIN + "/") + "index.html")
     pages = {}
+    products = []
     changed = []
     for file in files:
         path = ROOT / file
         source = path.read_text()
         updated = sync(source)
         if 'http-equiv="refresh"' not in updated:
-            nodes = (json.loads(m[1]) for m in SCHEMA.finditer(updated))
+            nodes = [json.loads(m[1]) for m in SCHEMA.finditer(updated)]
+            products.extend(n for n in nodes if n["@type"] == "SoftwareApplication")
             page = next(n for n in nodes if n.get("@type") in ("WebPage", "AboutPage", "CollectionPage"))
             pages[page["url"]] = (page["name"], page["description"], Content(updated).questions())
         if updated != source:
@@ -222,7 +266,7 @@ def main():
     for file in ("llms.txt", "llms-full.txt"):
         path = ROOT / file
         source = path.read_text()
-        updated = sync_brief(source, pages, expanded=file == "llms-full.txt")
+        updated = sync_brief(source, pages, expanded=file == "llms-full.txt", products=products)
         if updated != source:
             changed.append(file)
             if not args.check:

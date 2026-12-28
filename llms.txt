@@ -40,10 +40,10 @@ Source: [Services](https://ss49d1t1tech.in/services/). Published case studies be
 
 SS49 creates new products across industries. Named examples include Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
 
-- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.
-- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Manufacturing ERP software.
-- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Petrol pump management software.
-- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Business data analysis systems.
+- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Admissions, attendance, fees, assignments and family updates.
+- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Work orders, output, quality holds and dispatch quantities.
+- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Fuel sales, stock movements, collections and shift reconciliation.
+- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Sales, purchases, balances and the records behind each report.
 
 ## Delivery and commercial facts
 
@@ -86,7 +86,7 @@ Use the project register for engagement status and individual case studies for d
 - [Software Product Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
 - [The Invisible Engine: Digital Transformation | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/the-invisible-engine/)
 - [Internal Business Software UAE | SS49 D1T1TECH](https://ss49d1t1tech.in/internal-business-software-uae/)
-- [Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+- [Taktspan | Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
 - [Technology Product Company in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/nagpur-custom-software-company/)
 - [Litreloom | Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
 - [Software Product Pricing & Implementation Costs | SS49 D1T1TECH](https://ss49d1t1tech.in/pricing/)

@@ -19,15 +19,34 @@ class SearchMetadataTest(unittest.TestCase):
             self.assertIn(name, page.find("h1")[0].text())
             nodes = [json.loads(m.group(1)) for m in SCHEMA.finditer(source)]
             service = next(n for n in nodes if n["@type"] == "Service")
-            self.assertEqual(service["name"], name)
+            app, = [n for n in nodes if n["@type"] == "SoftwareApplication"]
+            self.assertEqual(app["name"], name)
+            self.assertEqual(app["publisher"]["@id"], ORIGIN + "/#organization")
+            self.assertIn(app["featureList"], page.find("main")[0].text())
+            self.assertEqual(service["name"], name + " implementation")
             self.assertEqual(service["url"], ORIGIN + "/" + path)
-            self.assertEqual(service["@id"], catalog[name]["@id"])
+            self.assertEqual(app["@id"], catalog[name]["@id"])
+            self.assertNotEqual(service["@id"], app["@id"])
             self.assertEqual(service["url"], catalog[name]["url"])
             webpage = next(n for n in nodes if n["@type"] == "WebPage")
-            self.assertEqual(webpage["mainEntity"]["@id"], service["@id"])
+            self.assertEqual(webpage["mainEntity"]["@id"], app["@id"])
+            self.assertIn({"@id": service["@id"]}, webpage["mentions"])
             self.assertIn(name, service["description"])
             self.assertTrue(any(name in a["name"] for n in nodes if n["@type"] == "FAQPage"
                                 for a in n["mainEntity"]))
+
+    def test_catalogue_separates_products_from_customer_projects(self):
+        source = (ROOT / "projects/index.html").read_text()
+        nodes = [json.loads(m[1]) for m in SCHEMA.finditer(source)]
+        page = next(n for n in nodes if n["@type"] == "CollectionPage")
+        lists = {n["@id"]: n for n in nodes if n["@type"] == "ItemList"}
+        self.assertIn(ORIGIN + "/projects/#itemlist", lists)
+        entries = lists[page["mainEntity"]["@id"]]["itemListElement"]
+        self.assertEqual([e["position"] for e in entries], list(range(1, len(entries) + 1)))
+        home = Content((ROOT / "index.html").read_text())
+        self.assertCountEqual([(e["item"]["name"], e["item"]["@id"]) for e in entries],
+                              [(p["name"], p["@id"]) for p in home.services(ORIGIN + "/")])
+        self.assertEqual(sync(source), source)
 
     def test_brief_refresh_preserves_intro_and_removes_stale_entries(self):
         pages = {ORIGIN + "/example/": ("Example", "Description", [("Who?", "Staff.")])}

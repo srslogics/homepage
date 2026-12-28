@@ -36,10 +36,10 @@ SS49 D1T1TECH is a technology product company based in Nagpur, Maharashtra, Indi
 
 SS49 creates new products across industries. Named examples include Bellquire for education, Taktspan for manufacturing, Litreloom for petroleum operations and Siftoryn for operational intelligence. Each system is tailored to the client’s workflows. Client examples illustrate individual scopes, not standard features or subscription plans.
 
-- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Education management software.
-- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Manufacturing ERP software.
-- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Petrol pump management software.
-- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Business data analysis systems.
+- [Bellquire](https://ss49d1t1tech.in/education-management-software-nagpur/): Admissions, attendance, fees, assignments and family updates.
+- [Taktspan](https://ss49d1t1tech.in/manufacturing-erp-software/): Work orders, output, quality holds and dispatch quantities.
+- [Litreloom](https://ss49d1t1tech.in/petrol-pump-management-software/): Fuel sales, stock movements, collections and shift reconciliation.
+- [Siftoryn](https://ss49d1t1tech.in/business-data-analysis-systems/): Sales, purchases, balances and the records behind each report.
 
 ## Product capabilities
 
@@ -153,7 +153,7 @@ Plan a new software product or an existing product rollout with SS49. Outline yo
 
 ### [Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH](https://ss49d1t1tech.in/business-data-analysis-systems/)
 
-Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.
+Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.
 
 - What is Siftoryn?
   Siftoryn is SS49’s business data analysis product. It connects operational reports to source records. Your team defines the calculations, reporting periods and data sources.
@@ -161,6 +161,12 @@ Siftoryn by SS49 brings operational intelligence to business data analysis. Conn
   Finance and operations teams can use Siftoryn to investigate differences between reports, such as sales booked and payments received.
 - How do we check a report before rollout?
   Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures.
+- Can Siftoryn use our existing sales records?
+  SS49 first checks the available exports or APIs, branch identifiers and reporting dates. A sample report can then be compared with a closed period before a connection is agreed.
+- How can a team start using Siftoryn?
+  Start with one figure, such as monthly sales. Agree how to treat returns and late entries, compare the result across branches and check exceptions with the person responsible for the report.
+- Are the KNP Signature screens a Siftoryn deployment?
+  No. KNP Signature is a separate SS49 implementation. Its screens illustrate how a team can investigate sales, purchases and balances, not a live Siftoryn installation.
 
 ### [Careers at SS49 D1T1TECH | Nagpur Software Company](https://ss49d1t1tech.in/careers/)
 
@@ -207,7 +213,7 @@ SS49 builds software products for Dubai organisations. Track requests, approvals
 
 ### [Bellquire | Education Management Software in Nagpur | SS49](https://ss49d1t1tech.in/education-management-software-nagpur/)
 
-Bellquire by SS49 is custom education management software for Nagpur schools, colleges and universities. Explore admissions, fees, attendance and parent apps.
+Bellquire by SS49 connects admissions, fees, attendance and family updates. Explore education management software for schools and colleges in Nagpur and beyond.
 
 - Who is Bellquire for?
   SS49 designs Bellquire for schools, colleges, universities and education groups. A preschool may prioritise daily updates for families, while a college may need department approvals and examination records.
@@ -215,6 +221,12 @@ Bellquire by SS49 is custom education management software for Nagpur schools, co
   Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across seven centres.
 - How do we check whether Bellquire fits our fee rules?
   Test an exception first. At Lakshya, a student withdrawal can change future fees without changing past receipts. Bring an anonymised example to the walkthrough. We’ll check what Bellquire can handle and identify any changes needed.
+- What does Bellquire do?
+  Bellquire is SS49’s education management software. It connects admissions, attendance, fees and classroom updates so staff, students and families can follow the same school day.
+- Can Bellquire use our attendance devices?
+  That depends on the device. SS49 checks whether it can export attendance records or share them through an API, then tests how student IDs and late entries match the school register.
+- What do the OctoMinds and Lakshya screens show?
+  The OctoMinds family portal under review illustrates daily updates. The deployed Lakshya ERP illustrates admissions and attendance. These are separate SS49 implementations, not a single standard package.
 
 ### [Software Product Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
 
@@ -235,9 +247,9 @@ Internal business software for UAE companies that need better approvals, cleaner
 - What is the best starting point?
   The best starting point is a proper requirement review so the business can decide whether it needs a focused workflow layer, reporting layer, or broader internal platform.
 
-### [Taktspan | Custom Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
+### [Taktspan | Manufacturing ERP Software | SS49 D1T1TECH](https://ss49d1t1tech.in/manufacturing-erp-software/)
 
-Taktspan is SS49’s custom manufacturing ERP software for production planning, material tracking, inspection and dispatch. Follow a work order through the plant.
+Taktspan by SS49 is manufacturing ERP software for work orders, production, inspection and dispatch. Try an example with quality holds and partial shipments.
 
 - Can we keep our accounting software?
   Yes, if it supports a suitable export or API. We check how item codes, units and invoices match before proposing an integration.
@@ -245,6 +257,12 @@ Taktspan is SS49’s custom manufacturing ERP software for production planning, 
   Yes. Choose a work order with a partial shipment or rejection. We can map it with the operator, quality lead and dispatcher before adding more lines.
 - What determines the cost of a manufacturing ERP?
   The estimate depends on sites, product variants, approval rules, historical data and machine connections. See our pricing guide for indicative ranges.
+- What is Taktspan?
+  Taktspan is SS49’s manufacturing ERP for following a work order through production, inspection and dispatch. It separates finished stock on hold from parts ready to ship.
+- How does Taktspan distinguish ready and outstanding quantities?
+  Ready means produced, cleared and not yet shipped. Outstanding means ordered but not yet shipped. Releasing an inspection hold increases the ready quantity without reducing the amount owed to the customer.
+- Is the Taktspan calculator a live factory screen?
+  No. The calculator uses an illustrative order for 1,000 parts. SS49’s work with Triveni Wire is in development. The example does not represent a deployed Triveni Wire system.
 
 ### [Technology Product Company in Nagpur | SS49 D1T1TECH](https://ss49d1t1tech.in/nagpur-custom-software-company/)
 
@@ -259,7 +277,7 @@ SS49 builds software products in Nagpur for businesses, enterprises and institut
 
 ### [Litreloom | Petrol Pump Management Software | SS49 D1T1TECH](https://ss49d1t1tech.in/petrol-pump-management-software/)
 
-Litreloom is SS49’s custom petrol pump management software. Explore shift reconciliation, fuel sales, collections and owner reporting with the Tuljai example.
+Litreloom by SS49 helps petrol pump managers reconcile fuel sales, credit and collections. Try a shift example and see Tuljai Petroleum’s station screens.
 
 - Can Litreloom give owners and managers separate access?
   Yes. SS49 builds access around each role. At Tuljai Petroleum, managers record shift activity in one app and owners review reports and payables in another.
@@ -267,6 +285,12 @@ Litreloom is SS49’s custom petrol pump management software. Explore shift reco
   Yes. We can organise shifts, deliveries and expenses by location so the owner can review each station separately before comparing totals.
 - Can the software read meters automatically?
   That depends on the equipment and available interfaces. We check the controller model and permitted data access before proposing automation. Manual readings are an alternative.
+- What is Litreloom?
+  Litreloom is SS49’s petrol pump management software. It helps station managers reconcile fuel sales with cash, digital receipts and credit, and gives owners a way to review differences.
+- How can a station evaluate Litreloom?
+  Use one completed shift. Compare opening and closing readings with payment totals, subtract cash expenses and check whether the result matches the cash in the till.
+- What does the Tuljai Petroleum example show?
+  The redacted Tuljai screens show a manager recording shift activity and an owner reviewing daily totals. Payment categories, nozzle layouts and approval rules depend on the station.
 
 ### [Software Product Pricing & Implementation Costs | SS49 D1T1TECH](https://ss49d1t1tech.in/pricing/)
 

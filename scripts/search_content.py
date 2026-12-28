@@ -86,7 +86,9 @@ class Content(HTMLParser):
             description = next(n.text() for n in node.walk() if n.tag == "p")
             anchor = canonical + "#" + node.attrs["id"]
             target = urljoin(canonical, node.attrs["href"]) if node.tag == "a" else anchor
-            result.append({"@type": "Service", "@id": target + "#service" if node.tag == "a" else anchor,
+            product = "data-product" in node.attrs
+            result.append({"@type": "SoftwareApplication" if product else "Service",
+                           "@id": target + "#software" if product else anchor,
                            "name": heading, "description": description, "url": target})
         return result
 

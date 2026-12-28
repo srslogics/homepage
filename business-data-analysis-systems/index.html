@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH</title>
-  <meta name="description" content="Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.">
+  <meta name="description" content="Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="theme-color" content="#faf6ef">
   <link rel="canonical" href="https://ss49d1t1tech.in/business-data-analysis-systems/">
@@ -22,7 +22,7 @@
   <link rel="preload" href="/assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH">
-  <meta property="og:description" content="Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.">
+  <meta property="og:description" content="Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ss49d1t1tech.in/business-data-analysis-systems/">
   <meta property="og:image" content="https://ss49d1t1tech.in/assets/brand/ss49-mark.png?v=20261007-share">
@@ -34,7 +34,7 @@
   <meta property="og:site_name" content="SS49 D1T1TECH (OPC) PRIVATE LIMITED">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH">
-  <meta name="twitter:description" content="Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.">
+  <meta name="twitter:description" content="Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.">
   <meta name="twitter:image" content="https://ss49d1t1tech.in/assets/brand/ss49-mark.png?v=20261007-share">
   <meta name="twitter:image:alt" content="SS49 D1T1TECH company logo">
   <script type="application/ld+json">
@@ -44,7 +44,7 @@
   "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#webpage",
   "url": "https://ss49d1t1tech.in/business-data-analysis-systems/",
   "name": "Siftoryn | Business Data Analysis Systems | SS49 D1T1TECH",
-  "description": "Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records.",
+  "description": "Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.",
   "isPartOf": {
     "@id": "https://ss49d1t1tech.in/#website"
   },
@@ -52,12 +52,17 @@
     "@id": "https://ss49d1t1tech.in/#organization"
   },
   "mainEntity": {
-    "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#service"
+    "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#software"
   },
   "inLanguage": "en",
   "publisher": {
     "@id": "https://ss49d1t1tech.in/#organization"
-  }
+  },
+  "mentions": [
+    {
+      "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#service"
+    }
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -85,8 +90,8 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#service",
-  "name": "Siftoryn",
-  "serviceType": "Business data analysis systems",
+  "name": "Siftoryn implementation",
+  "serviceType": "Software implementation",
   "provider": {
     "@id": "https://ss49d1t1tech.in/#organization"
   },
@@ -97,7 +102,25 @@
     "United States"
   ],
   "url": "https://ss49d1t1tech.in/business-data-analysis-systems/",
-  "description": "Siftoryn by SS49 brings operational intelligence to business data analysis. Connect sales, stock and receipts to decision dashboards built around your records."
+  "description": "Setup, workflow review and rollout planning for Siftoryn."
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#software",
+  "name": "Siftoryn",
+  "url": "https://ss49d1t1tech.in/business-data-analysis-systems/",
+  "applicationCategory": "BusinessApplication",
+  "description": "Siftoryn by SS49 connects business reports to source records. Compare branch sales, investigate balances and explore a reporting example from KNP Signature.",
+  "featureList": "Sales, purchases, balances and the records behind each report.",
+  "publisher": {
+    "@id": "https://ss49d1t1tech.in/#organization"
+  },
+  "mainEntityOfPage": {
+    "@id": "https://ss49d1t1tech.in/business-data-analysis-systems/#webpage"
+  }
 }
   </script>
   <script type="application/ld+json">
@@ -176,6 +199,30 @@
         "@type": "Answer",
         "text": "Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Siftoryn use our existing sales records?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SS49 first checks the available exports or APIs, branch identifiers and reporting dates. A sample report can then be compared with a closed period before a connection is agreed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can a team start using Siftoryn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with one figure, such as monthly sales. Agree how to treat returns and late entries, compare the result across branches and check exceptions with the person responsible for the report."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the KNP Signature screens a Siftoryn deployment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. KNP Signature is a separate SS49 implementation. Its screens illustrate how a team can investigate sales, purchases and balances, not a live Siftoryn installation."
+      }
     }
   ]
 }
@@ -250,7 +297,7 @@
           <div>
             <span class="eyebrow">Siftoryn / Intelligence</span>
             <h2>Which records explain the total?</h2>
-            <p>Sales, purchases, balances and the records behind each report.</p>
+            <p data-features>Sales, purchases, balances and the records behind each report.</p>
             <strong>Set up for your team</strong>
             <p>Data sources, calculation rules, reporting periods and access by role.</p>
           </div>
@@ -386,6 +433,18 @@
             <article class="card">
               <h3>How do we check a report before rollout?</h3>
               <p>Choose a period with a known closing balance. Compare the report with your ledger and trace any differences to individual entries before relying on the figures.</p>
+            </article>
+            <article class="card">
+              <h3>Can Siftoryn use our existing sales records?</h3>
+              <p>SS49 first checks the available exports or APIs, branch identifiers and reporting dates. A sample report can then be compared with a closed period before a connection is agreed.</p>
+            </article>
+            <article class="card">
+              <h3>How can a team start using Siftoryn?</h3>
+              <p>Start with one figure, such as monthly sales. Agree how to treat returns and late entries, compare the result across branches and check exceptions with the person responsible for the report.</p>
+            </article>
+            <article class="card">
+              <h3>Are the KNP Signature screens a Siftoryn deployment?</h3>
+              <p>No. KNP Signature is a separate SS49 implementation. Its screens illustrate how a team can investigate sales, purchases and balances, not a live Siftoryn installation.</p>
             </article>
           </div>
         </div>
