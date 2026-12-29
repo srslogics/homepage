@@ -1,0 +1,113 @@
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 3rem);
+}
+
+.page-case-index .story-grid .case-study-card {
+  grid-column: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid var(--surface-line);
+  border-top: 2px solid var(--accent);
+}
+
+.page-case-index .story-grid .case-study-card h3 {
+  color: var(--text-primary);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  line-height: 1.14;
+  text-wrap: balance;
+}
+
+.page-case-index .story-grid .case-study-card p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.page-case-index .story-grid .case-study-card .case-study-client {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.story-grid .case-card-image {
+  width: 100%;
+  margin: auto 0 0;
+  padding-top: 1.5rem;
+}
+
+.story-grid .compact-actions {
+  margin-top: 1.25rem;
+}
+
+.story-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 2rem;
+  padding-block: .75rem;
+  border-block: 1px solid var(--surface-line);
+}
+
+.story-nav a {
+  padding-block: .65rem;
+  color: var(--accent);
+  font-size: .94rem;
+  font-weight: 600;
+}
+
+.story-nav a:hover,
+.story-nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+
+main section[id] {
+  scroll-margin-top: 7rem;
+}
+
+.story-example {
+  margin-block: 2rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: #f2f7ff;
+  border-left: 3px solid var(--accent);
+}
+
+.story-example h3 {
+  margin-block: .75rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.story-example p {
+  max-width: 72ch;
+  margin-top: .65rem;
+  line-height: 1.65;
+}
+
+@media (min-width: 981px) {
+  .page-case-index .story-grid .case-study-card {
+    display: grid;
+    grid-row: span 6;
+    grid-template-rows: subgrid;
+    row-gap: 1.25rem;
+    justify-items: start;
+  }
+
+  .story-grid .case-study-card > * {
+    margin-block: 0;
+  }
+
+  .case-evidence.story-reverse {
+    grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  }
+
+  .story-reverse figure {
+    order: 1;
+  }
+}
+
+@media (max-width: 980px) {
+  .story-grid, .case-evidence {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -119,10 +119,10 @@ test("approved knowledge keeps statuses accurate and excludes private source pat
   const octo = knowledge.projects.find((p) => p.client === "OctoMinds Preschool");
   const register = await readFile(new URL("../projects/index.html", import.meta.url), "utf8");
   const client = await readFile(new URL("../assets/js/assistant.js", import.meta.url), "utf8");
-  assert.equal(octo.status, "In review");
-  assert.ok(register.split('id="octominds-preschool"')[1].split("</article>")[0].includes('class="status-pill">' + octo.status + '</span>'));
-  assert.match(client, /OctoMinds Preschool[^.]+in review/);
-  assert.match(octo.review, /acceptance.*pending/);
+  assert.equal(octo.status, "Deployed");
+  assert.ok(register.split('id="octominds-preschool"')[1].split("</article>")[0].includes('class="status-pill live">' + octo.status + '</span>'));
+  assert.match(client, /OctoMinds Preschool[^.]+deployed across nine centres/);
+  assert.match(octo.rollout, /discontinued the previous ERP/);
   assert.equal(knowledge.projects.find((p) => p.client === "Lakshya Institute").status, "Deployed");
   assert.match(instructions, /not limited to a particular industry/);
   assert.doesNotMatch(JSON.stringify(knowledge), /\/Users\/|onrender\.com|\+91|₹|7709196193/);

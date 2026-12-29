@@ -106,7 +106,7 @@ Sources: https://ss49d1t1tech.in/pricing/ and https://ss49d1t1tech.in/process/
 
 ## Industry examples
 
-- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across seven centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
+- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across nine centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
 - [Tuljai Petroleum](https://ss49d1t1tech.in/projects/#tuljai-petroleum): Owner and station manager apps. The [shift reconciliation example](https://ss49d1t1tech.in/petrol-pump-management-software/) illustrates the process, not client financial data.
 - [Triveni Wire](https://ss49d1t1tech.in/projects/#triveni-wire): Manufacturing ERP in development. The [production example](https://ss49d1t1tech.in/manufacturing-erp-software/) illustrates a possible scope, not verified client outcomes.
 - [Shubham Singh](https://ss49d1t1tech.in/about/#founder), founder and author of [The Invisible Engine](https://ss49d1t1tech.in/insights/the-invisible-engine/).
@@ -178,23 +178,23 @@ See how SS49 D1T1TECH develops software products for preschool centres, educatio
 
 ### [KNP Poultry Trading & Finance Console | SS49 Case Study](https://ss49d1t1tech.in/case-studies/knp-enterprise-finance/)
 
-Explore KNP's custom poultry trading software: counter billing, live-stock reconciliation, party ledgers, data imports, reporting, and thermal printing.
+KNP Enterprises reports identifying about ₹1 lakh in billing leakage using SS49’s poultry trading software to check stock, customer statements and bill edits.
 
 ### [Lakshya Custom Education ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/)
 
-How SS49 built Lakshya Institute's custom education ERP: five applications connecting fees, biometric attendance, payroll, examinations, and parent access.
+How Lakshya Institute moved from Excel and paper registers to SS49’s education ERP in one month, connecting biometric attendance, payroll, fees and parent access.
 
 ### [OctoMinds Preschool ERP Case Study | SS49 D1T1TECH](https://ss49d1t1tech.in/case-studies/octominds-preschool/)
 
-How SS49 built five applications for OctoMinds Preschool in Nagpur, from admissions and classroom updates to inventory across seven centres.
+How OctoMinds Preschool switched nine centres to SS49’s ERP in one week, migrated records for a school of 2,000+ students and moved staff coordination off WhatsApp.
 
 ### [Royal Celebration Console | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/riyansh-venue-management/)
 
-See how SS49 D1T1TECH built the Royal Celebration Console to manage enquiries, bookings, hotel stays, vendors, payments, and venue readiness.
+How Royal Celebrations replaced paper registers with SS49’s venue software to prevent booking conflicts and track payments across two halls and 60+ hotel rooms.
 
 ### [Utsav Poultry Integration System | SS49 D1T1TECH Case Study](https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/)
 
-See how SS49 D1T1TECH built a poultry integration system for Utsav Feed Industries around farmer reporting, owner visibility, and on-site operational use.
+How Utsav Feed Industries moved 50+ farmers off WhatsApp for daily reporting and used SS49’s poultry software to compare batches and calculate settlements.
 
 ### [Client Reviews | SS49 D1T1TECH](https://ss49d1t1tech.in/client-reviews/)
 
@@ -218,7 +218,7 @@ Bellquire by SS49 connects admissions, fees, attendance and family updates. Expl
 - Who is Bellquire for?
   SS49 designs Bellquire for schools, colleges, universities and education groups. A preschool may prioritise daily updates for families, while a college may need department approvals and examination records.
 - Can a preschool connect teachers and families?
-  Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across seven centres.
+  Yes. SS49 built five connected applications for OctoMinds Preschool in Nagpur. Teachers record class updates, parents can switch between siblings, and administrators track supplies across nine centres.
 - How do we check whether Bellquire fits our fee rules?
   Test an exception first. At Lakshya, a student withdrawal can change future fees without changing past receipts. Bring an anonymised example to the walkthrough. We’ll check what Bellquire can handle and identify any changes needed.
 - What does Bellquire do?
@@ -226,7 +226,7 @@ Bellquire by SS49 connects admissions, fees, attendance and family updates. Expl
 - Can Bellquire use our attendance devices?
   That depends on the device. SS49 checks whether it can export attendance records or share them through an API, then tests how student IDs and late entries match the school register.
 - What do the OctoMinds and Lakshya screens show?
-  The OctoMinds family portal under review illustrates daily updates. The deployed Lakshya ERP illustrates admissions and attendance. These are separate SS49 implementations, not a single standard package.
+  The OctoMinds family portal illustrates daily updates. The deployed Lakshya ERP illustrates admissions and attendance. These are separate SS49 implementations, not a single standard package.
 
 ### [Software Product Insights | SS49 D1T1TECH](https://ss49d1t1tech.in/insights/)
 

@@ -128,7 +128,7 @@ def main():
     assert sum("<img " in card for card in cards) == 7, "Seven projects have application previews on the homepage"
     assert sum("Application preview not published" in card for card in cards) == 9
     for status, count in [
-        ("Deployed", 3), ("On-site", 1), ("In development", 4), ("In review", 1),
+        ("Deployed", 4), ("On-site", 1), ("In development", 4), ("In review", 0),
         ("Contracted development", 1), ("Discovery &amp; architecture", 4), ("New project", 5),
     ]:
         assert sum(f"<span>{status}</span>" in card for card in cards) == count, status

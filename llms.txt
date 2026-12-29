@@ -60,7 +60,7 @@ SS49 creates new products across industries. Named examples include Bellquire fo
 
 ## Industry examples
 
-- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across seven centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
+- [OctoMinds Preschool](https://ss49d1t1tech.in/case-studies/octominds-preschool/): Five applications for enquiries, administration, teachers, families and inventory across nine centres. See [Lakshya](https://ss49d1t1tech.in/case-studies/lakshya-education-operations/) for a different education workflow.
 - [Tuljai Petroleum](https://ss49d1t1tech.in/projects/#tuljai-petroleum): Owner and station manager apps. The [shift reconciliation example](https://ss49d1t1tech.in/petrol-pump-management-software/) illustrates the process, not client financial data.
 - [Triveni Wire](https://ss49d1t1tech.in/projects/#triveni-wire): Manufacturing ERP in development. The [production example](https://ss49d1t1tech.in/manufacturing-erp-software/) illustrates a possible scope, not verified client outcomes.
 - [Shubham Singh](https://ss49d1t1tech.in/about/#founder), founder and author of [The Invisible Engine](https://ss49d1t1tech.in/insights/the-invisible-engine/).

@@ -49,8 +49,8 @@ export const knowledge = {
       source: "https://ss49d1t1tech.in/case-studies/utsav-feeds-poultry/"
     },
     {
-      client: "OctoMinds Preschool", system: "Website, administration portal, inventory, teacher and parent apps across seven centres",
-      status: "In review", review: "Final user acceptance and security and privacy review pending as of 20 December 2026",
+      client: "OctoMinds Preschool", system: "Website, administration portal, inventory, teacher and parent apps across nine centres",
+      status: "Deployed", rollout: "All nine centres switched within one week and discontinued the previous ERP. Internal staff coordination moved off WhatsApp.",
       workflow: "Teachers record class updates and parents can switch between siblings. Online fee collection, payroll and transport tracking are outside the delivered scope.",
       source: "https://ss49d1t1tech.in/case-studies/octominds-preschool/"
     },
